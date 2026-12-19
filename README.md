@@ -8,6 +8,8 @@
 [![Python Pipeline](https://img.shields.io/badge/Python_3.12+-Triple--GRACE_%7C_IAAFT_%7C_EOF_%7C_Granger-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.scipy.org/)
 
 > **About this repository.** This is the post-submission fixed revision of our 2026 NASA Space Apps Challenge project (*"Be An Earth System Trend Detective!"*), published after the deadline as a clean engineering reference. It is not the graded submission, and it fixes the narrative drift, scientific caveats, visualization bugs, and multi-mission gaps found during post-hackathon review.
+>
+> **Vercel deployment:** [fixed-not-submittable-nasa-stratum4d-space-apps-nqh0w153h.vercel.app](https://fixed-not-submittable-nasa-stratum4d-space-apps-nqh0w153h.vercel.app/?basin=BASIN_CALIFORNIA_CV) *(currently behind Vercel Deployment Protection for logged-out requests; disable Deployment Protection or link the public production alias in Vercel Project Settings for open access).*
 
 ---
 
@@ -20,24 +22,24 @@
 | **How do gravity centers agree?** | Triple-center ensemble across **JPL RL06.3 CRI**, **UT CSR RL06.3**, and **NASA GSFC RL06v2.0 OBP-ICE6GD** across all 215 basins: **163 `3/3_AGREE`**, **52 `2/3_MAJORITY`**, **0 `DIVERGE`**. Earlier dual-center JPL vs. CSR audit remains exported (`190 AGREE`, `25 DIVERGE`). | [`public/data/triple_center_grace.json`](public/data/triple_center_grace.json), [`pipeline/compute_triple_center_grace.py`](pipeline/compute_triple_center_grace.py) |
 | **What new 2026 missions & causal checks shipped?** | Zero-auth **SWOT Hydrocron Reach D WSE** (`Lower Mississippi`, `n = 176`; `Lower Amazon`, `n = 110`), **NISAR L2 GUNW / L3 SME2 ASF DAAC catalog** (6 overdraft hotspots, catalog-only), **Granger causal F-tests** (1,652 tested edges, 412 BH-FDR `q < 0.05`), **DP AR(1)-BIC multi-changepoints** (173 single-break, 14 multi-break), **Global EOF/PCA** (`38.79%` variance across PC1 to PC3), and **IAAFT surrogate dipole gating** (2 confirmed dipoles, 6 demoted to `statistical_anti_phase`). | [`public/data/swot_hydrocron.json`](public/data/swot_hydrocron.json), [`public/data/nisar_catalog.json`](public/data/nisar_catalog.json), [`public/data/causal_and_changepoints.json`](public/data/causal_and_changepoints.json), [`public/data/eof_modes.json`](public/data/eof_modes.json) |
 | **What is AI vs. real Earth data?** | **0% AI Earth science data.** Satellite, gauge, and reanalysis series are real NASA/NOAA/USGS products with zero synthetic gap interpolation. Claude and Gemini assisted with application and pipeline code ([`Ai Disclosure`](Ai%20Disclosure)). Optional OpenRouter summaries route through `/api/triage` (or a tab-only `sessionStorage` BYO key) with a deterministic numeric verifier and provenance chips. | [`Ai Disclosure`](Ai%20Disclosure), [`api/triage.ts`](api/triage.ts), [`src/lib/numericGuardrail.ts`](src/lib/numericGuardrail.ts) |
-| **Test & build gates** | `oxlint` 0 errors (23 pre-existing warnings), `vitest` **76/76** (9 files, including Python/TS golden parity), `tsc -b && vite build` exit 0, `pytest` **19/19** (including 4 Wave C data contract tests), `esbuild api/triage.ts` exit 0, Playwright dark & light checks clean. | [`.github/workflows/ci.yml`](.github/workflows/ci.yml), [`pipeline/test_pipeline.py`](pipeline/test_pipeline.py) |
+| **Test & build gates** | `oxlint` 0 errors (23 pre-existing warnings), `vitest` **76/76** (9 files, including Python/TS golden parity), `tsc -b && vite build` exit 0, `pytest` **19/19** (including 4 Wave C data contract tests), `esbuild api/triage.ts` exit 0, Playwright verification clean. | [`.github/workflows/ci.yml`](.github/workflows/ci.yml), [`pipeline/test_pipeline.py`](pipeline/test_pipeline.py) |
 
 ---
 
 ## Visual Tour (Current Fixed Build)
 
-Every screenshot below was captured directly from the verified `v3.1 + Wave C` build (`215` basins, `2002–2026`, dark and light themes). No legacy `30`-basin or `2024` captures remain in `screenshots/`.
+Every screenshot below was captured directly from the verified `v3.1 + Wave C` build (`215` basins, `2002–2026`, dark theme; light theme is also supported via the header toggle). No legacy `30`-basin or `2024` captures remain in `screenshots/`.
 
 ### 1. Primary Workbenches (3D Globe & 2D Map)
 
 ![3D WebGL Globe in dark mode showing all 215 basins in 2 draw calls with California Central Valley selected](screenshots/workbench_first_screen.png)
 
-*Default dark workbench. All 215 catchments render in **2 batched WebGL draw calls** (fill mesh + border line segments via GPU `DataTexture` lookup). The right panel answers the four challenge questions above the fold with 4-test consensus, gravimetry agreement, automatic high-persistence ($\rho_1 = 0.900$) caveats, and a **Split at Breakpoint** chart toggle.*
+*Default dark workbench. All 215 catchments render in **2 batched WebGL draw calls** (fill mesh + border line segments via GPU `DataTexture` lookup). The right panel answers the four challenge questions above the fold with `4/4 agree sig.`, `3/3 centers`, automatic high-persistence ($\rho_1 = 0.900$) caveats, and a **Split at Breakpoint** chart toggle.*
 
-| Light-theme 3D Globe · Triple-center spread | Dark-theme 2D Map · Triple-center spread |
+| 3D Globe · Triple-center spread | 2D Map · Triple-center spread |
 | :---: | :---: |
-| ![Light theme 3D globe colored by triple-center GRACE spread with Lower Amazon caveats](screenshots/globe_3d_light_triple_spread.png) | ![Dark theme 2D equirectangular map colored by triple-center GRACE spread](screenshots/map2d_triple_spread_dark.png) |
-| *Light theme (`[data-theme="light"]`) with `Triple-center spread` mode. Lower Amazon shows `Methods disagree`, `3/3 centers`, and both statistical caveat banners.* | *2D equirectangular map colored by trend SD across JPL, CSR, and GSFC (`<0.15`, `0.15–0.5`, `>0.5 cm/yr`), with polar ice margins showing the largest inter-center spread.* |
+| ![3D globe colored by triple-center GRACE spread with Lower Amazon caveats](screenshots/globe_3d_triple_spread.png) | ![2D equirectangular map colored by triple-center GRACE spread](screenshots/map2d_triple_spread_dark.png) |
+| *3D globe with `Triple-center spread` mode. Lower Amazon shows `Methods disagree`, `3/3 centers`, and both statistical caveat banners.* | *2D equirectangular map colored by trend SD across JPL, CSR, and GSFC (`<0.15`, `0.15–0.5`, `>0.5 cm/yr`), with polar ice margins showing the largest inter-center spread.* |
 
 | California Central Valley · `3/3 centers` pill | Lower Amazon · Honest non-significance |
 | :---: | :---: |
@@ -57,10 +59,10 @@ Every screenshot below was captured directly from the verified `v3.1 + Wave C` b
 
 ### 3. 2026 NASA Missions: SWOT Hydrocron WSE & NISAR Catalog
 
-| NISAR L-Band SAR Catalog (ASF DAAC) | SWOT Hydrocron River WSE (Dark mode) | SWOT Hydrocron River WSE (Light mode) |
-| :---: | :---: | :---: |
-| ![NISAR L-Band SAR catalog card tagged Catalog only](screenshots/nisar_sar_catalog.png) | ![SWOT Hydrocron River WSE sparkline and water-balance residual in dark mode](screenshots/swot_hydrocron_dark.png) | ![SWOT Hydrocron River WSE sparkline and water-balance residual in light mode](screenshots/swot_hydrocron_light.png) |
-| *Real zero-auth ASF DAAC metadata for 6 overdraft hotspots (12 L2 `GUNW` interferograms + 6 L3 `SME2` granules per hotspot). Explicitly badged **`Catalog only (not stacked InSAR)`**.* | *Real pass-level Reach D water surface elevation (`n = 176`, `-12.52` to `28.99 m`) on Lower Mississippi with `vC→vD` May 2025 transition marker and `Water-Balance Residual` card above.* | *Light-theme parity across the SWOT sparkline (3 explicit evenly spaced date ticks), `Water-Balance Residual`, and `Triple-center spread` 2D map.* |
+| NISAR L-Band SAR Catalog (ASF DAAC) | SWOT Hydrocron River WSE & Water-Balance Residual |
+| :---: | :---: |
+| ![NISAR L-Band SAR catalog card tagged Catalog only](screenshots/nisar_sar_catalog.png) | ![SWOT Hydrocron River WSE sparkline and water-balance residual](screenshots/swot_hydrocron_dark.png) |
+| *Real zero-auth ASF DAAC metadata for 6 overdraft hotspots (12 L2 `GUNW` interferograms + 6 L3 `SME2` granules per hotspot). Explicitly badged **`Catalog only (not stacked InSAR)`**.* | *Real pass-level Reach D water surface elevation (`n = 176`, `-12.52` to `28.99 m`) on Lower Mississippi with `vC→vD` May 2025 transition marker, 3 explicit evenly spaced date ticks, and `Water-Balance Residual` card above.* |
 
 ---
 
@@ -96,12 +98,12 @@ Every screenshot below was captured directly from the verified `v3.1 + Wave C` b
 
 ---
 
-### 6. Light Theme, Dual Compare, Water Budget & BYO CSV Importer
+### 6. Dual Compare, Water Budget & BYO CSV Importer
 
-| Dual-Region Compare (Light Theme) | Global Water Budget to 2035 (Light Theme) |
+| Dual-Region Compare | Global Water Budget to 2035 |
 | :---: | :---: |
-| ![Light theme Dual Compare Inspector for Sierra Nevada pair](screenshots/dual_compare_light.png) | ![Light theme Tab 5 global water budget with +1.936 mm/yr GMSL](screenshots/water_budget_light_2035.png) |
-| *CSS-variable chart tokens keep trend lines, scatter points, tooltips, and Paired Newey-West HAC stats legible in both themes.* | *Non-overlapping 85,912-cell JPL land-mask ledger: `-700.55 Gt/yr` net trend (`+1.936 mm/yr` GMSL, 95% CI `[1.899, 1.978]`), fixed lower CI band mask in light mode.* |
+| ![Dual Compare Inspector for Sierra Nevada pair](screenshots/dual_compare.png) | ![Tab 5 global water budget with +1.936 mm/yr GMSL](screenshots/water_budget_2035.png) |
+| *Paired comparison with scatter regression, ENSO/IOD phase shading, and Paired Newey-West HAC slope-difference test.* | *Non-overlapping 85,912-cell JPL land-mask ledger: `-700.55 Gt/yr` net trend (`+1.936 mm/yr` GMSL, 95% CI `[1.899, 1.978]`) with extrapolated 95% confidence band.* |
 
 | BYO NASA CSV Importer (`CsvImporterModal.tsx`) | Ask the Analyst · Provenance & Guardrail |
 | :---: | :---: |
@@ -117,9 +119,9 @@ Every screenshot below was captured directly from the verified `v3.1 + Wave C` b
 | ![Virtual Station Probe showing HTTP 503 error and Retry NASA POWER button](screenshots/probe_offline_error_retry.png) | ![StratifiedBlockView clearly labelled Conceptual Aquifer Illustration](screenshots/view_subsurface.png) |
 | *When NASA POWER returns HTTP 503/429 or times out (10 s timeout, 2 retries), the probe shows an explicit error and retry button rather than substituting random data.* | *Moved out of the top header view switcher and explicitly labelled as an educational schematic (not a borehole survey or direct InSAR), removing fabricated reservoir/crop percentages.* |
 
-| 5-Language i18n (`zh-TW` Light Theme) | 15-Minute Classroom Mode |
+| 5-Language i18n (`zh-TW` Traditional Chinese) | 15-Minute Classroom Mode |
 | :---: | :---: |
-| ![Light theme Traditional Chinese 2D consensus map with translated legend](screenshots/map2d_zhtw_light_consensus.png) | ![Guided tour with 15-Minute Classroom Mode and downloadable HTML lab sheet](screenshots/learn_classroom_mode.png) |
+| ![Traditional Chinese 2D consensus map with translated legend](screenshots/map2d_zhtw_consensus.png) | ![Guided tour with 15-Minute Classroom Mode and downloadable HTML lab sheet](screenshots/learn_classroom_mode.png) |
 | *Full `en`, `zh-TW`, `ja`, `de`, and `fr` translations (`164` keys each) including map mode labels and legends.* | *Three 5-minute guided blocks inside the scrollable lesson panel plus a standalone downloadable HTML lab worksheet (`stratum4d-classroom-lab-sheet.html`).* |
 
 | Tablet `768px` (Zero Header Clipping) | Mobile `390px` (Auto-Collapsed Drawers) |
