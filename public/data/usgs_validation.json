@@ -1,0 +1,720 @@
+{
+  "source": "USGS NWIS Monthly Statistics (parameterCd=00060)",
+  "unit": "m³/s",
+  "gauges": {
+    "BASIN_CALIFORNIA_CV": {
+      "site_no": "11447650",
+      "station_name": "Sacramento River at Freeport, CA",
+      "unit": "m³/s",
+      "valid_months": 162,
+      "mean_m3s": 551.129,
+      "theil_sen_slope_m3s_yr": -23.633,
+      "p_hr": 0.013758,
+      "hamed_rao_z": -2.4635,
+      "ols_ar1_p": 0.048461,
+      "q10_m3s": 1020.511,
+      "q50_m3s": 434.664,
+      "q90_m3s": 248.721,
+      "fdc_curve": [
+        {
+          "p_exceed": 0.0,
+          "discharge_m3s": 2198.803
+        },
+        {
+          "p_exceed": 4.17,
+          "discharge_m3s": 1410.203
+        },
+        {
+          "p_exceed": 8.33,
+          "discharge_m3s": 1143.694
+        },
+        {
+          "p_exceed": 12.5,
+          "discharge_m3s": 951.552
+        },
+        {
+          "p_exceed": 16.67,
+          "discharge_m3s": 773.239
+        },
+        {
+          "p_exceed": 20.83,
+          "discharge_m3s": 672.584
+        },
+        {
+          "p_exceed": 25.0,
+          "discharge_m3s": 629.837
+        },
+        {
+          "p_exceed": 29.17,
+          "discharge_m3s": 578.832
+        },
+        {
+          "p_exceed": 33.33,
+          "discharge_m3s": 536.699
+        },
+        {
+          "p_exceed": 37.5,
+          "discharge_m3s": 509.137
+        },
+        {
+          "p_exceed": 41.67,
+          "discharge_m3s": 498.377
+        },
+        {
+          "p_exceed": 45.83,
+          "discharge_m3s": 482.543
+        },
+        {
+          "p_exceed": 50.0,
+          "discharge_m3s": 434.664
+        },
+        {
+          "p_exceed": 54.17,
+          "discharge_m3s": 412.942
+        },
+        {
+          "p_exceed": 58.33,
+          "discharge_m3s": 388.224
+        },
+        {
+          "p_exceed": 62.5,
+          "discharge_m3s": 379.694
+        },
+        {
+          "p_exceed": 66.67,
+          "discharge_m3s": 356.32
+        },
+        {
+          "p_exceed": 70.83,
+          "discharge_m3s": 344.014
+        },
+        {
+          "p_exceed": 75.0,
+          "discharge_m3s": 326.139
+        },
+        {
+          "p_exceed": 79.17,
+          "discharge_m3s": 303.993
+        },
+        {
+          "p_exceed": 83.33,
+          "discharge_m3s": 279.563
+        },
+        {
+          "p_exceed": 87.5,
+          "discharge_m3s": 255.556
+        },
+        {
+          "p_exceed": 91.67,
+          "discharge_m3s": 232.918
+        },
+        {
+          "p_exceed": 95.83,
+          "discharge_m3s": 218.533
+        },
+        {
+          "p_exceed": 100.0,
+          "discharge_m3s": 162.822
+        }
+      ],
+      "r_grace": 0.5984,
+      "lag_grace_months": 0,
+      "r_veda_runoff": 0.3661
+    },
+    "BASIN_COLORADO": {
+      "site_no": "09380000",
+      "station_name": "Colorado River at Lees Ferry, AZ",
+      "unit": "m³/s",
+      "valid_months": 290,
+      "mean_m3s": 335.972,
+      "theil_sen_slope_m3s_yr": -1.526,
+      "p_hr": 0.153448,
+      "hamed_rao_z": -1.4275,
+      "ols_ar1_p": 0.275046,
+      "q10_m3s": 419.118,
+      "q50_m3s": 328.475,
+      "q90_m3s": 238.292,
+      "fdc_curve": [
+        {
+          "p_exceed": 0.0,
+          "discharge_m3s": 691.781
+        },
+        {
+          "p_exceed": 4.17,
+          "discharge_m3s": 465.494
+        },
+        {
+          "p_exceed": 8.33,
+          "discharge_m3s": 422.369
+        },
+        {
+          "p_exceed": 12.5,
+          "discharge_m3s": 411.373
+        },
+        {
+          "p_exceed": 16.67,
+          "discharge_m3s": 397.521
+        },
+        {
+          "p_exceed": 20.83,
+          "discharge_m3s": 384.425
+        },
+        {
+          "p_exceed": 25.0,
+          "discharge_m3s": 379.021
+        },
+        {
+          "p_exceed": 29.17,
+          "discharge_m3s": 375.198
+        },
+        {
+          "p_exceed": 33.33,
+          "discharge_m3s": 369.535
+        },
+        {
+          "p_exceed": 37.5,
+          "discharge_m3s": 360.473
+        },
+        {
+          "p_exceed": 41.67,
+          "discharge_m3s": 346.929
+        },
+        {
+          "p_exceed": 45.83,
+          "discharge_m3s": 336.121
+        },
+        {
+          "p_exceed": 50.0,
+          "discharge_m3s": 328.475
+        },
+        {
+          "p_exceed": 54.17,
+          "discharge_m3s": 318.541
+        },
+        {
+          "p_exceed": 58.33,
+          "discharge_m3s": 307.474
+        },
+        {
+          "p_exceed": 62.5,
+          "discharge_m3s": 299.415
+        },
+        {
+          "p_exceed": 66.67,
+          "discharge_m3s": 292.135
+        },
+        {
+          "p_exceed": 70.83,
+          "discharge_m3s": 289.08
+        },
+        {
+          "p_exceed": 75.0,
+          "discharge_m3s": 282.545
+        },
+        {
+          "p_exceed": 79.17,
+          "discharge_m3s": 279.336
+        },
+        {
+          "p_exceed": 83.33,
+          "discharge_m3s": 273.663
+        },
+        {
+          "p_exceed": 87.5,
+          "discharge_m3s": 251.482
+        },
+        {
+          "p_exceed": 91.67,
+          "discharge_m3s": 234.223
+        },
+        {
+          "p_exceed": 95.83,
+          "discharge_m3s": 228.61
+        },
+        {
+          "p_exceed": 100.0,
+          "discharge_m3s": 214.642
+        }
+      ],
+      "r_grace": 0.4248,
+      "lag_grace_months": 0,
+      "r_veda_runoff": -0.1855
+    },
+    "BASIN_MISSISSIPPI_UPPER": {
+      "site_no": "07010000",
+      "station_name": "Mississippi River at St. Louis, MO",
+      "unit": "m³/s",
+      "valid_months": 294,
+      "mean_m3s": 6482.72,
+      "theil_sen_slope_m3s_yr": 17.944,
+      "p_hr": 0.766362,
+      "hamed_rao_z": 0.2971,
+      "ols_ar1_p": 0.683716,
+      "q10_m3s": 12101.204,
+      "q50_m3s": 5531.696,
+      "q90_m3s": 2605.093,
+      "fdc_curve": [
+        {
+          "p_exceed": 0.0,
+          "discharge_m3s": 22922.487
+        },
+        {
+          "p_exceed": 4.17,
+          "discharge_m3s": 14038.903
+        },
+        {
+          "p_exceed": 8.33,
+          "discharge_m3s": 12675.328
+        },
+        {
+          "p_exceed": 12.5,
+          "discharge_m3s": 11236.833
+        },
+        {
+          "p_exceed": 16.67,
+          "discharge_m3s": 10020.86
+        },
+        {
+          "p_exceed": 20.83,
+          "discharge_m3s": 9280.257
+        },
+        {
+          "p_exceed": 25.0,
+          "discharge_m3s": 8510.628
+        },
+        {
+          "p_exceed": 29.17,
+          "discharge_m3s": 7850.846
+        },
+        {
+          "p_exceed": 33.33,
+          "discharge_m3s": 7276.486
+        },
+        {
+          "p_exceed": 37.5,
+          "discharge_m3s": 6951.786
+        },
+        {
+          "p_exceed": 41.67,
+          "discharge_m3s": 6580.835
+        },
+        {
+          "p_exceed": 45.83,
+          "discharge_m3s": 6102.516
+        },
+        {
+          "p_exceed": 50.0,
+          "discharge_m3s": 5531.696
+        },
+        {
+          "p_exceed": 54.17,
+          "discharge_m3s": 5163.459
+        },
+        {
+          "p_exceed": 58.33,
+          "discharge_m3s": 4621.309
+        },
+        {
+          "p_exceed": 62.5,
+          "discharge_m3s": 4270.888
+        },
+        {
+          "p_exceed": 66.67,
+          "discharge_m3s": 4004.002
+        },
+        {
+          "p_exceed": 70.83,
+          "discharge_m3s": 3838.585
+        },
+        {
+          "p_exceed": 75.0,
+          "discharge_m3s": 3444.036
+        },
+        {
+          "p_exceed": 79.17,
+          "discharge_m3s": 3203.933
+        },
+        {
+          "p_exceed": 83.33,
+          "discharge_m3s": 2991.203
+        },
+        {
+          "p_exceed": 87.5,
+          "discharge_m3s": 2710.276
+        },
+        {
+          "p_exceed": 91.67,
+          "discharge_m3s": 2494.714
+        },
+        {
+          "p_exceed": 95.83,
+          "discharge_m3s": 2278.798
+        },
+        {
+          "p_exceed": 100.0,
+          "discharge_m3s": 1894.68
+        }
+      ],
+      "r_grace": 0.7136,
+      "lag_grace_months": 0,
+      "r_veda_runoff": 0.2621
+    },
+    "BASIN_MISSISSIPPI_LOWER": {
+      "site_no": "07289000",
+      "station_name": "Mississippi River at Vicksburg, MS",
+      "unit": "m³/s",
+      "valid_months": 200,
+      "mean_m3s": 20918.773,
+      "theil_sen_slope_m3s_yr": -159.031,
+      "p_hr": 0.487033,
+      "hamed_rao_z": -0.695,
+      "ols_ar1_p": 0.641683,
+      "q10_m3s": 34690.969,
+      "q50_m3s": 19251.208,
+      "q90_m3s": 9233.274,
+      "fdc_curve": [
+        {
+          "p_exceed": 0.0,
+          "discharge_m3s": 56548.743
+        },
+        {
+          "p_exceed": 4.17,
+          "discharge_m3s": 41782.687
+        },
+        {
+          "p_exceed": 8.33,
+          "discharge_m3s": 36059.144
+        },
+        {
+          "p_exceed": 12.5,
+          "discharge_m3s": 33562.542
+        },
+        {
+          "p_exceed": 16.67,
+          "discharge_m3s": 30973.911
+        },
+        {
+          "p_exceed": 20.83,
+          "discharge_m3s": 28463.386
+        },
+        {
+          "p_exceed": 25.0,
+          "discharge_m3s": 26937.108
+        },
+        {
+          "p_exceed": 29.17,
+          "discharge_m3s": 24753.289
+        },
+        {
+          "p_exceed": 33.33,
+          "discharge_m3s": 24030.62
+        },
+        {
+          "p_exceed": 37.5,
+          "discharge_m3s": 23442.101
+        },
+        {
+          "p_exceed": 41.67,
+          "discharge_m3s": 22186.485
+        },
+        {
+          "p_exceed": 45.83,
+          "discharge_m3s": 21191.266
+        },
+        {
+          "p_exceed": 50.0,
+          "discharge_m3s": 19251.208
+        },
+        {
+          "p_exceed": 54.17,
+          "discharge_m3s": 18405.95
+        },
+        {
+          "p_exceed": 58.33,
+          "discharge_m3s": 17428.783
+        },
+        {
+          "p_exceed": 62.5,
+          "discharge_m3s": 15435.159
+        },
+        {
+          "p_exceed": 66.67,
+          "discharge_m3s": 14108.397
+        },
+        {
+          "p_exceed": 70.83,
+          "discharge_m3s": 13439.647
+        },
+        {
+          "p_exceed": 75.0,
+          "discharge_m3s": 12478.526
+        },
+        {
+          "p_exceed": 79.17,
+          "discharge_m3s": 11841.161
+        },
+        {
+          "p_exceed": 83.33,
+          "discharge_m3s": 11137.96
+        },
+        {
+          "p_exceed": 87.5,
+          "discharge_m3s": 9833.379
+        },
+        {
+          "p_exceed": 91.67,
+          "discharge_m3s": 8995.318
+        },
+        {
+          "p_exceed": 95.83,
+          "discharge_m3s": 7126.996
+        },
+        {
+          "p_exceed": 100.0,
+          "discharge_m3s": 5249.943
+        }
+      ],
+      "r_grace": 0.6089,
+      "lag_grace_months": 0,
+      "r_veda_runoff": 0.4605
+    },
+    "BASIN_COLUMBIA": {
+      "site_no": "14105700",
+      "station_name": "Columbia River at The Dalles, OR",
+      "unit": "m³/s",
+      "valid_months": 283,
+      "mean_m3s": 4802.805,
+      "theil_sen_slope_m3s_yr": -18.441,
+      "p_hr": 0.273566,
+      "hamed_rao_z": -1.0949,
+      "ols_ar1_p": 0.378393,
+      "q10_m3s": 7941.743,
+      "q50_m3s": 4040.814,
+      "q90_m3s": 2745.148,
+      "fdc_curve": [
+        {
+          "p_exceed": 0.0,
+          "discharge_m3s": 13801.631
+        },
+        {
+          "p_exceed": 4.17,
+          "discharge_m3s": 9608.614
+        },
+        {
+          "p_exceed": 8.33,
+          "discharge_m3s": 8589.915
+        },
+        {
+          "p_exceed": 12.5,
+          "discharge_m3s": 7073.548
+        },
+        {
+          "p_exceed": 16.67,
+          "discharge_m3s": 6558.182
+        },
+        {
+          "p_exceed": 20.83,
+          "discharge_m3s": 6081.043
+        },
+        {
+          "p_exceed": 25.0,
+          "discharge_m3s": 5727.082
+        },
+        {
+          "p_exceed": 29.17,
+          "discharge_m3s": 5344.097
+        },
+        {
+          "p_exceed": 33.33,
+          "discharge_m3s": 4980.933
+        },
+        {
+          "p_exceed": 37.5,
+          "discharge_m3s": 4593.7
+        },
+        {
+          "p_exceed": 41.67,
+          "discharge_m3s": 4340.973
+        },
+        {
+          "p_exceed": 45.83,
+          "discharge_m3s": 4159.037
+        },
+        {
+          "p_exceed": 50.0,
+          "discharge_m3s": 4040.814
+        },
+        {
+          "p_exceed": 54.17,
+          "discharge_m3s": 3899.938
+        },
+        {
+          "p_exceed": 58.33,
+          "discharge_m3s": 3801.537
+        },
+        {
+          "p_exceed": 62.5,
+          "discharge_m3s": 3742.071
+        },
+        {
+          "p_exceed": 66.67,
+          "discharge_m3s": 3664.2
+        },
+        {
+          "p_exceed": 70.83,
+          "discharge_m3s": 3543.853
+        },
+        {
+          "p_exceed": 75.0,
+          "discharge_m3s": 3422.091
+        },
+        {
+          "p_exceed": 79.17,
+          "discharge_m3s": 3292.541
+        },
+        {
+          "p_exceed": 83.33,
+          "discharge_m3s": 3140.338
+        },
+        {
+          "p_exceed": 87.5,
+          "discharge_m3s": 2943.536
+        },
+        {
+          "p_exceed": 91.67,
+          "discharge_m3s": 2715.727
+        },
+        {
+          "p_exceed": 95.83,
+          "discharge_m3s": 2604.654
+        },
+        {
+          "p_exceed": 100.0,
+          "discharge_m3s": 2331.326
+        }
+      ],
+      "r_grace": 0.6402,
+      "lag_grace_months": 0,
+      "r_veda_runoff": 0.7648
+    },
+    "BASIN_OHIO": {
+      "site_no": "03611500",
+      "station_name": "Ohio River at Metropolis, IL",
+      "unit": "m³/s",
+      "valid_months": 153,
+      "mean_m3s": 8427.91,
+      "theil_sen_slope_m3s_yr": -133.082,
+      "p_hr": 0.18145,
+      "hamed_rao_z": -1.3363,
+      "ols_ar1_p": 0.270904,
+      "q10_m3s": 15309.786,
+      "q50_m3s": 7543.608,
+      "q90_m3s": 2341.407,
+      "fdc_curve": [
+        {
+          "p_exceed": 0.0,
+          "discharge_m3s": 25553.122
+        },
+        {
+          "p_exceed": 4.17,
+          "discharge_m3s": 19700.03
+        },
+        {
+          "p_exceed": 8.33,
+          "discharge_m3s": 16005.626
+        },
+        {
+          "p_exceed": 12.5,
+          "discharge_m3s": 14840.859
+        },
+        {
+          "p_exceed": 16.67,
+          "discharge_m3s": 13141.849
+        },
+        {
+          "p_exceed": 20.83,
+          "discharge_m3s": 12565.129
+        },
+        {
+          "p_exceed": 25.0,
+          "discharge_m3s": 11870.422
+        },
+        {
+          "p_exceed": 29.17,
+          "discharge_m3s": 11180.435
+        },
+        {
+          "p_exceed": 33.33,
+          "discharge_m3s": 10900.098
+        },
+        {
+          "p_exceed": 37.5,
+          "discharge_m3s": 9735.332
+        },
+        {
+          "p_exceed": 41.67,
+          "discharge_m3s": 8668.731
+        },
+        {
+          "p_exceed": 45.83,
+          "discharge_m3s": 8093.899
+        },
+        {
+          "p_exceed": 50.0,
+          "discharge_m3s": 7543.608
+        },
+        {
+          "p_exceed": 54.17,
+          "discharge_m3s": 7133.014
+        },
+        {
+          "p_exceed": 58.33,
+          "discharge_m3s": 6135.317
+        },
+        {
+          "p_exceed": 62.5,
+          "discharge_m3s": 5295.25
+        },
+        {
+          "p_exceed": 66.67,
+          "discharge_m3s": 4900.702
+        },
+        {
+          "p_exceed": 70.83,
+          "discharge_m3s": 4364.57
+        },
+        {
+          "p_exceed": 75.0,
+          "discharge_m3s": 4100.279
+        },
+        {
+          "p_exceed": 79.17,
+          "discharge_m3s": 3453.711
+        },
+        {
+          "p_exceed": 83.33,
+          "discharge_m3s": 3016.688
+        },
+        {
+          "p_exceed": 87.5,
+          "discharge_m3s": 2667.164
+        },
+        {
+          "p_exceed": 91.67,
+          "discharge_m3s": 2114.796
+        },
+        {
+          "p_exceed": 95.83,
+          "discharge_m3s": 1691.743
+        },
+        {
+          "p_exceed": 100.0,
+          "discharge_m3s": 945.216
+        }
+      ],
+      "r_grace": 0.5347,
+      "lag_grace_months": 0,
+      "r_veda_runoff": -0.164
+    }
+  }
+}

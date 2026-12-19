@@ -1,0 +1,1991 @@
+{
+  "pipeline_version": "3.0-dual-grace-4test-consensus",
+  "dataset": "GRACE/GRACE-FO JPL RL06.3 CRI + CSR RL06.3 + MODIS MOD13Q1 + NASA POWER + NASA VEDA",
+  "variable": "Liquid Water Equivalent Thickness (lwe_thickness)",
+  "unit": "cm/year",
+  "temporal_range": [
+    "2002-04-01",
+    "2026-09-01"
+  ],
+  "epochs_processed": 294,
+  "basins_total": 215,
+  "basins_flagship": 30,
+  "basins_significant": 155,
+  "basins_inconclusive": 60,
+  "significance_rate_pct": 72.1,
+  "fdr_threshold": 0.05,
+  "consensus_counts": {
+    "AGREE_SIGNIFICANT": 156,
+    "AGREE_NOT_SIGNIFICANT": 15,
+    "METHODS_DISAGREE": 44
+  },
+  "jpl_csr_agreement_counts": {
+    "AGREE": 190,
+    "DIVERGE": 25
+  },
+  "multi_var_summary": {
+    "precip": {
+      "basins_evaluated": 215,
+      "basins_significant": 46,
+      "methods_disagree": 46
+    },
+    "temp": {
+      "basins_evaluated": 215,
+      "basins_significant": 106,
+      "methods_disagree": 44
+    },
+    "soil": {
+      "basins_evaluated": 209,
+      "basins_significant": 45,
+      "methods_disagree": 95
+    },
+    "et": {
+      "basins_evaluated": 210,
+      "basins_significant": 40,
+      "methods_disagree": 72
+    },
+    "runoff": {
+      "basins_evaluated": 4,
+      "basins_significant": 0,
+      "methods_disagree": 2
+    },
+    "ndvi": {
+      "basins_evaluated": 187,
+      "basins_significant": 36,
+      "methods_disagree": 67
+    },
+    "no2": {
+      "basins_evaluated": 4,
+      "basins_significant": 2,
+      "methods_disagree": 2
+    }
+  },
+  "global_mass_ledger": {
+    "source": "GRCTellus.JPL.200204_202609.GLO.RL06.3M.MSCNv04CRI.nc",
+    "ocean_area_10_6_km2": 361.8,
+    "land_cells_total": 85912,
+    "land_area_km2": 146854047.1,
+    "gmsl_mm_yr": 1.936,
+    "gmsl_ci_mm_yr": [
+      1.899,
+      1.978
+    ],
+    "net_mass_trend_gt_yr": -700.55,
+    "regions": {
+      "Antarctica": {
+        "cells": 24308,
+        "area_km2": 12397435.2,
+        "slope_gt_yr": -124.85,
+        "ci_low_gt_yr": -129.01,
+        "ci_high_gt_yr": -120.87,
+        "gmsl_mm_yr": 0.345,
+        "gmsl_ci_mm_yr": [
+          0.334,
+          0.357
+        ],
+        "hamed_rao_z": -4.9776,
+        "p_hr": 1e-06,
+        "n_valid": 259
+      },
+      "Greenland": {
+        "cells": 3196,
+        "area_km2": 2737482.4,
+        "slope_gt_yr": -289.75,
+        "ci_low_gt_yr": -294.67,
+        "ci_high_gt_yr": -285.01,
+        "gmsl_mm_yr": 0.801,
+        "gmsl_ci_mm_yr": [
+          0.788,
+          0.814
+        ],
+        "hamed_rao_z": -5.8105,
+        "p_hr": 0.0,
+        "n_valid": 259
+      },
+      "North America": {
+        "cells": 11754,
+        "area_km2": 21454308.4,
+        "slope_gt_yr": -152.72,
+        "ci_low_gt_yr": -159.48,
+        "ci_high_gt_yr": -145.48,
+        "gmsl_mm_yr": 0.422,
+        "gmsl_ci_mm_yr": [
+          0.402,
+          0.441
+        ],
+        "hamed_rao_z": -5.2093,
+        "p_hr": 0.0,
+        "n_valid": 259
+      },
+      "South America": {
+        "cells": 6214,
+        "area_km2": 17918460.7,
+        "slope_gt_yr": -38.68,
+        "ci_low_gt_yr": -45.55,
+        "ci_high_gt_yr": -32.3,
+        "gmsl_mm_yr": 0.107,
+        "gmsl_ci_mm_yr": [
+          0.089,
+          0.126
+        ],
+        "hamed_rao_z": -3.362,
+        "p_hr": 0.000774,
+        "n_valid": 259
+      },
+      "Europe": {
+        "cells": 6958,
+        "area_km2": 12871546.4,
+        "slope_gt_yr": -136.4,
+        "ci_low_gt_yr": -140.37,
+        "ci_high_gt_yr": -132.33,
+        "gmsl_mm_yr": 0.377,
+        "gmsl_ci_mm_yr": [
+          0.366,
+          0.388
+        ],
+        "hamed_rao_z": -6.0936,
+        "p_hr": 0.0,
+        "n_valid": 259
+      },
+      "Africa": {
+        "cells": 11261,
+        "area_km2": 32861635.6,
+        "slope_gt_yr": 90.19,
+        "ci_low_gt_yr": 82.44,
+        "ci_high_gt_yr": 97.39,
+        "gmsl_mm_yr": -0.249,
+        "gmsl_ci_mm_yr": [
+          -0.269,
+          -0.228
+        ],
+        "hamed_rao_z": 3.8202,
+        "p_hr": 0.000133,
+        "n_valid": 259
+      },
+      "Oceania": {
+        "cells": 3341,
+        "area_km2": 9332511.3,
+        "slope_gt_yr": 18.23,
+        "ci_low_gt_yr": 14.34,
+        "ci_high_gt_yr": 21.6,
+        "gmsl_mm_yr": -0.05,
+        "gmsl_ci_mm_yr": [
+          -0.06,
+          -0.04
+        ],
+        "hamed_rao_z": 2.3317,
+        "p_hr": 0.019717,
+        "n_valid": 259
+      },
+      "Asia": {
+        "cells": 18880,
+        "area_km2": 37280667.1,
+        "slope_gt_yr": -59.26,
+        "ci_low_gt_yr": -65.01,
+        "ci_high_gt_yr": -53.74,
+        "gmsl_mm_yr": 0.164,
+        "gmsl_ci_mm_yr": [
+          0.149,
+          0.18
+        ],
+        "hamed_rao_z": -4.7776,
+        "p_hr": 2e-06,
+        "n_valid": 259
+      }
+    },
+    "aggregates": {
+      "Global Land (All Non-Overlapping)": {
+        "cells": 85912,
+        "area_km2": 146854047.1,
+        "slope_gt_yr": -700.55,
+        "ci_low_gt_yr": -715.48,
+        "ci_high_gt_yr": -687.15,
+        "gmsl_mm_yr": 1.936,
+        "gmsl_ci_mm_yr": [
+          1.899,
+          1.978
+        ],
+        "hamed_rao_z": -7.1606,
+        "p_hr": 0.0,
+        "n_valid": 259
+      },
+      "Global Land (Excl. Antarctica & Greenland)": {
+        "cells": 58408,
+        "area_km2": 131719129.5,
+        "slope_gt_yr": -283.88,
+        "ci_low_gt_yr": -295.5,
+        "ci_high_gt_yr": -273.23,
+        "gmsl_mm_yr": 0.785,
+        "gmsl_ci_mm_yr": [
+          0.755,
+          0.817
+        ],
+        "hamed_rao_z": -7.6597,
+        "p_hr": 0.0,
+        "n_valid": 259
+      }
+    },
+    "cell_level_summary": {
+      "gain_gt_yr": 470.07,
+      "loss_gt_yr": -1182.95,
+      "net_gt_yr": -712.88,
+      "land_cells_evaluated": 85912,
+      "land_area_km2": 146854047.1
+    }
+  },
+  "field_significance": {
+    "n_basins": 215,
+    "n_spatial_eff": 14.76,
+    "local_sig_fraction": 0.7395,
+    "fdr_sig_fraction": 0.7209,
+    "livezey_chen_crit_fraction": 0.2,
+    "livezey_chen_p": 0.0,
+    "mc_field_p": 0.0,
+    "field_significant": true
+  },
+  "methodology": {
+    "gap_handling": "Zero synthetic interpolation; missing GRACE months preserved as null",
+    "decomposition": "12-month STL seasonal extraction applied only to finite observations",
+    "trend_tests": [
+      "Original Mann-Kendall (un-whitened)",
+      "Hamed-Rao (1998) Modified Mann-Kendall Var*(S) (no double pre-whitening)",
+      "Hirsch-Slack (1982) Seasonal Mann-Kendall",
+      "OLS linear trend with AR(1) Bartlett effective sample size t-test"
+    ],
+    "slope_estimator": "Theil-Sen on real elapsed decimal years with Sen's CI + 500-draw moving-block bootstrap CI",
+    "fdr_control": "Benjamini-Hochberg (1995) False Discovery Rate Control across 215 basins",
+    "dual_grace_audit": "JPL RL06.3 CRI vs CSR RL06.3 cross-verification + Case 08 C20/C30 & gap-bias audit"
+  },
+  "dipoles_detected": [
+    {
+      "system": "Sierra Nevada Orographic Dipole",
+      "basin_a": "BASIN_CALIFORNIA_CV",
+      "basin_b": "BASIN_GREAT_BASIN_EAST",
+      "upwind": "BASIN_CALIFORNIA_CV",
+      "downwind": "BASIN_GREAT_BASIN_EAST",
+      "inverse_correlation_r": 0.8957,
+      "opposing_divergence": 0.212,
+      "dipole_strength": 3.0,
+      "pair_type": "regional_contrast",
+      "mechanism": "Pacific Atmospheric River blocking vs. Lee-side rain shadow desiccation",
+      "rho1_a": 0.8905,
+      "rho1_b": 0.9048,
+      "n_eff_r": 27.9,
+      "p_eff_r": 0.0,
+      "p_iaaft": 0.000999
+    },
+    {
+      "system": "South American Monsoon Dipole",
+      "basin_a": "BASIN_AMAZON_LOWER",
+      "basin_b": "BASIN_SAO_FRANCISCO",
+      "upwind": "BASIN_AMAZON_LOWER",
+      "downwind": "BASIN_SAO_FRANCISCO",
+      "inverse_correlation_r": -0.1279,
+      "opposing_divergence": 1.058,
+      "dipole_strength": 21.5,
+      "pair_type": "regional_contrast",
+      "mechanism": "South Atlantic Convergence Zone (SACZ) moisture deflection and convective dipole",
+      "rho1_a": 0.9127,
+      "rho1_b": 0.8662,
+      "n_eff_r": 30.3,
+      "p_eff_r": 0.498424,
+      "p_iaaft": 0.456543
+    },
+    {
+      "system": "East Asian Monsoon Dipole",
+      "basin_a": "BASIN_YANGTZE",
+      "basin_b": "BASIN_YELLOW_RIVER",
+      "upwind": "BASIN_YANGTZE",
+      "downwind": "BASIN_YELLOW_RIVER",
+      "inverse_correlation_r": 0.0881,
+      "opposing_divergence": 0.705,
+      "dipole_strength": 10.1,
+      "pair_type": "regional_contrast",
+      "mechanism": "Western Pacific Subtropical High stalling and Meiyu front latitudinal entrapment",
+      "rho1_a": 0.7492,
+      "rho1_b": 0.8853,
+      "n_eff_r": 52.4,
+      "p_eff_r": 0.532955,
+      "p_iaaft": 0.456543
+    },
+    {
+      "system": "Himalayan Orographic Monsoon Dipole",
+      "basin_a": "BASIN_INDUS",
+      "basin_b": "BASIN_GANGES_BRAHMAPUTRA",
+      "upwind": "BASIN_INDUS",
+      "downwind": "BASIN_GANGES_BRAHMAPUTRA",
+      "inverse_correlation_r": -0.2536,
+      "opposing_divergence": 0.236,
+      "dipole_strength": 16.1,
+      "pair_type": "regional_contrast",
+      "mechanism": "Orographically guided monsoon depression tracking vs. intensive transboundary tubewell pumping",
+      "rho1_a": 0.8949,
+      "rho1_b": 0.8458,
+      "n_eff_r": 35.8,
+      "p_eff_r": 0.136443,
+      "p_iaaft": 0.262737
+    },
+    {
+      "system": "Caspian-Tibet Water Reversal",
+      "basin_a": "BASIN_CASPIAN",
+      "basin_b": "BASIN_TIBETAN_PLATEAU",
+      "upwind": "BASIN_CASPIAN",
+      "downwind": "BASIN_TIBETAN_PLATEAU",
+      "inverse_correlation_r": 0.3977,
+      "opposing_divergence": 5.506,
+      "dipole_strength": 50.0,
+      "pair_type": "regional_contrast",
+      "mechanism": "Volga upstream impoundment and evaporative drawdown vs. alpine glacier meltwater and endorheic lake expansion",
+      "rho1_a": 0.9851,
+      "rho1_b": 0.9185,
+      "n_eff_r": 12.9,
+      "p_eff_r": 0.179534,
+      "p_iaaft": 0.041958
+    },
+    {
+      "system": "African Hydrological Seesaw",
+      "basin_a": "BASIN_CONGO",
+      "basin_b": "BASIN_SAHEL",
+      "upwind": "BASIN_CONGO",
+      "downwind": "BASIN_SAHEL",
+      "inverse_correlation_r": 0.2627,
+      "opposing_divergence": 0.345,
+      "dipole_strength": 4.9,
+      "pair_type": "regional_contrast",
+      "mechanism": "ITCZ meridional migration modulating West African Monsoon penetration against rainforest buffer equilibrium",
+      "rho1_a": 0.9191,
+      "rho1_b": 0.9516,
+      "n_eff_r": 17.3,
+      "p_eff_r": 0.30304,
+      "p_iaaft": 0.512488
+    },
+    {
+      "system": "Indian Ocean Dipole (IOD)",
+      "basin_a": "BASIN_IOD_WEST",
+      "basin_b": "BASIN_IOD_EAST",
+      "upwind": "BASIN_IOD_WEST",
+      "downwind": "BASIN_IOD_EAST",
+      "inverse_correlation_r": -0.1219,
+      "opposing_divergence": 0.884,
+      "dipole_strength": 18.7,
+      "pair_type": "regional_contrast",
+      "mechanism": "Equatorial Indian Ocean zonal sea-surface temperature gradient modulating convective rainfall divergence",
+      "rho1_a": 0.8794,
+      "rho1_b": 0.8462,
+      "n_eff_r": 38.0,
+      "p_eff_r": 0.465905,
+      "p_iaaft": 0.46953
+    },
+    {
+      "system": "Antarctic Cryosphere Redistribution",
+      "basin_a": "BASIN_WEST_ANTARCTICA",
+      "basin_b": "BASIN_EAST_ANTARCTICA",
+      "upwind": "BASIN_WEST_ANTARCTICA",
+      "downwind": "BASIN_EAST_ANTARCTICA",
+      "inverse_correlation_r": -0.4791,
+      "opposing_divergence": 22.099,
+      "dipole_strength": 74.0,
+      "pair_type": "confirmed_dipole",
+      "mechanism": "Circumpolar Deep Water basal melting of marine-terminating ice shelves vs. orographic snowfall accumulation",
+      "rho1_a": 0.9509,
+      "rho1_b": 0.9153,
+      "n_eff_r": 17.9,
+      "p_eff_r": 0.044631,
+      "p_iaaft": 0.173826
+    }
+  ],
+  "auto_discovered_dipoles": [
+    {
+      "system": "Antarctic Cryosphere Redistribution",
+      "basin_a": "BASIN_WEST_ANTARCTICA",
+      "basin_b": "BASIN_EAST_ANTARCTICA",
+      "name_a": "West Antarctic Ice Sheet / Amundsen Sea",
+      "name_b": "East Antarctic Plateau / Dronning Maud Land",
+      "continent_a": "Antarctica",
+      "continent_b": "Antarctica",
+      "slope_a": -20.6713,
+      "slope_b": 1.4275,
+      "q_fdr_a": 0.0,
+      "q_fdr_b": 1e-06,
+      "opposing_divergence": 22.099,
+      "detrended_r": -0.4791,
+      "inverse_correlation_r": -0.4791,
+      "p_hac": 0.0,
+      "hac_delta_beta": -21.9659,
+      "distance_km": 3512.0,
+      "anti_phase_driver": null,
+      "anti_phase_r_a": null,
+      "anti_phase_r_b": null,
+      "dipole_strength": 73.0,
+      "pair_type": "statistical_anti_phase",
+      "mechanism": "Opposing secular trends (-20.67 vs +1.43 cm/yr); Bretherton N_eff = 17.9, p_eff = 0.0446, p_iaaft = 0.1738. No shared climate driver verified — treat as statistical coincidence / independent forcing.",
+      "rho1_a": 0.9509,
+      "rho1_b": 0.9153,
+      "n_eff_r": 17.9,
+      "p_eff_r": 0.044631,
+      "p_iaaft": 0.173826
+    },
+    {
+      "system": "Svalbard vs. Lake Rukwa",
+      "basin_a": "HYBAS_2030059510",
+      "basin_b": "HYBAS_1030040370",
+      "name_a": "Svalbard",
+      "name_b": "Lake Rukwa",
+      "continent_a": "Europe",
+      "continent_b": "Africa",
+      "slope_a": -35.0833,
+      "slope_b": 1.544,
+      "q_fdr_a": 3e-06,
+      "q_fdr_b": 0.01704,
+      "opposing_divergence": 36.627,
+      "detrended_r": -0.6007,
+      "inverse_correlation_r": -0.6007,
+      "p_hac": 0.0,
+      "hac_delta_beta": -36.7158,
+      "distance_km": 9657.2,
+      "anti_phase_driver": null,
+      "anti_phase_r_a": null,
+      "anti_phase_r_b": null,
+      "dipole_strength": 69.0,
+      "pair_type": "statistical_anti_phase",
+      "mechanism": "Opposing secular trends (-35.08 vs +1.54 cm/yr); Bretherton N_eff = 13.1, p_eff = 0.0295, p_iaaft = 0.1768. No shared climate driver verified — treat as statistical coincidence / independent forcing.",
+      "rho1_a": 0.9897,
+      "rho1_b": 0.9135,
+      "n_eff_r": 13.1,
+      "p_eff_r": 0.029513,
+      "p_iaaft": 0.176823
+    },
+    {
+      "system": "NW Greenland Ice vs. Sumatra-Java / Eastern IOD Basin",
+      "basin_a": "HYBAS_9030010370",
+      "basin_b": "BASIN_IOD_EAST",
+      "name_a": "NW Greenland Ice",
+      "name_b": "Sumatra-Java / Eastern IOD Basin",
+      "continent_a": "North America",
+      "continent_b": "Oceania",
+      "slope_a": -16.3969,
+      "slope_b": 1.3104,
+      "q_fdr_a": 1e-06,
+      "q_fdr_b": 0.0,
+      "opposing_divergence": 17.707,
+      "detrended_r": -0.4871,
+      "inverse_correlation_r": -0.4871,
+      "p_hac": 0.0,
+      "hac_delta_beta": -17.5588,
+      "distance_km": 11670.4,
+      "anti_phase_driver": "ENSO_MEI",
+      "anti_phase_r_a": -0.2246,
+      "anti_phase_r_b": 0.2015,
+      "dipole_strength": 64.5,
+      "pair_type": "confirmed_dipole",
+      "mechanism": "Opposing secular mass trends (-16.40 vs +1.31 cm/yr) with anti-phase ENSO_MEI teleconnection (r=-0.22/+0.20; Bretherton N_eff = 22.9, p_eff = 0.0186, p_iaaft = 0.0030).",
+      "rho1_a": 0.9895,
+      "rho1_b": 0.8462,
+      "n_eff_r": 22.9,
+      "p_eff_r": 0.018607,
+      "p_iaaft": 0.002997
+    },
+    {
+      "system": "Caspian Sea Basin vs. Chari-Logone",
+      "basin_a": "BASIN_CASPIAN",
+      "basin_b": "HYBAS_1030040190",
+      "name_a": "Caspian Sea Basin",
+      "name_b": "Chari-Logone",
+      "continent_a": "Asia",
+      "continent_b": "Africa",
+      "slope_a": -5.6885,
+      "slope_b": 0.9137,
+      "q_fdr_a": 3e-06,
+      "q_fdr_b": 0.00241,
+      "opposing_divergence": 6.602,
+      "detrended_r": -0.6697,
+      "inverse_correlation_r": -0.6697,
+      "p_hac": 0.0,
+      "hac_delta_beta": -6.8088,
+      "distance_km": 4771.4,
+      "anti_phase_driver": null,
+      "anti_phase_r_a": null,
+      "anti_phase_r_b": null,
+      "dipole_strength": 62.0,
+      "pair_type": "statistical_anti_phase",
+      "mechanism": "Opposing secular trends (-5.69 vs +0.91 cm/yr); Bretherton N_eff = 9.3, p_eff = 0.0430, p_iaaft = 0.0679. No shared climate driver verified — treat as statistical coincidence / independent forcing.",
+      "rho1_a": 0.9851,
+      "rho1_b": 0.9445,
+      "n_eff_r": 9.3,
+      "p_eff_r": 0.042975,
+      "p_iaaft": 0.067932
+    },
+    {
+      "system": "Patagonian Fjords vs. Mearim-Itapecuru",
+      "basin_a": "HYBAS_6030021870",
+      "basin_b": "HYBAS_6030008320",
+      "name_a": "Patagonian Fjords",
+      "name_b": "Mearim-Itapecuru",
+      "continent_a": "South America",
+      "continent_b": "South America",
+      "slope_a": -6.8215,
+      "slope_b": 1.1876,
+      "q_fdr_a": 0.0,
+      "q_fdr_b": 0.015815,
+      "opposing_divergence": 8.009,
+      "detrended_r": -0.3978,
+      "inverse_correlation_r": -0.3978,
+      "p_hac": 0.0,
+      "hac_delta_beta": -7.9442,
+      "distance_km": 5481.8,
+      "anti_phase_driver": "ENSO_MEI",
+      "anti_phase_r_a": 0.2187,
+      "anti_phase_r_b": -0.5292,
+      "dipole_strength": 60.8,
+      "pair_type": "statistical_anti_phase",
+      "mechanism": "Opposing secular trends (-6.82 vs +1.19 cm/yr) with anti-phase ENSO_MEI lag response (r=+0.22/-0.53), but monthly anti-phase is not significant after persistence/surrogate correction (Bretherton N_eff = 24.5, p_eff = 0.0512, p_iaaft = 0.0869).",
+      "rho1_a": 0.9089,
+      "rho1_b": 0.9098,
+      "n_eff_r": 24.5,
+      "p_eff_r": 0.051234,
+      "p_iaaft": 0.086913
+    },
+    {
+      "system": "Novaya Zemlya vs. Nile River Basin",
+      "basin_a": "HYBAS_2030062920",
+      "basin_b": "BASIN_NILE",
+      "name_a": "Novaya Zemlya",
+      "name_b": "Nile River Basin",
+      "continent_a": "Europe",
+      "continent_b": "Africa",
+      "slope_a": -17.8789,
+      "slope_b": 0.8894,
+      "q_fdr_a": 2e-06,
+      "q_fdr_b": 5.8e-05,
+      "opposing_divergence": 18.768,
+      "detrended_r": -0.5349,
+      "inverse_correlation_r": -0.5349,
+      "p_hac": 0.0,
+      "hac_delta_beta": -18.5595,
+      "distance_km": 7277.7,
+      "anti_phase_driver": null,
+      "anti_phase_r_a": null,
+      "anti_phase_r_b": null,
+      "dipole_strength": 56.2,
+      "pair_type": "statistical_anti_phase",
+      "mechanism": "Opposing secular trends (-17.88 vs +0.89 cm/yr); Bretherton N_eff = 15.9, p_eff = 0.0335, p_iaaft = 0.1848. No shared climate driver verified — treat as statistical coincidence / independent forcing.",
+      "rho1_a": 0.9775,
+      "rho1_b": 0.9047,
+      "n_eff_r": 15.9,
+      "p_eff_r": 0.033469,
+      "p_iaaft": 0.184815
+    },
+    {
+      "system": "Iceland vs. Oueme-Ogun",
+      "basin_a": "HYBAS_2030057170",
+      "basin_b": "HYBAS_1030022430",
+      "name_a": "Iceland",
+      "name_b": "Oueme-Ogun",
+      "continent_a": "Europe",
+      "continent_b": "Africa",
+      "slope_a": -7.6735,
+      "slope_b": 0.974,
+      "q_fdr_a": 0.0,
+      "q_fdr_b": 0.001679,
+      "opposing_divergence": 8.647,
+      "detrended_r": -0.3489,
+      "inverse_correlation_r": -0.3489,
+      "p_hac": 0.0,
+      "hac_delta_beta": -8.519,
+      "distance_km": 6626.3,
+      "anti_phase_driver": "NAO",
+      "anti_phase_r_a": 0.2078,
+      "anti_phase_r_b": -0.246,
+      "dipole_strength": 53.6,
+      "pair_type": "statistical_anti_phase",
+      "mechanism": "Opposing secular trends (-7.67 vs +0.97 cm/yr) with anti-phase NAO lag response (r=+0.21/-0.25), but monthly anti-phase is not significant after persistence/surrogate correction (Bretherton N_eff = 51.6, p_eff = 0.0116, p_iaaft = 0.0529).",
+      "rho1_a": 0.7642,
+      "rho1_b": 0.8741,
+      "n_eff_r": 51.6,
+      "p_eff_r": 0.011616,
+      "p_iaaft": 0.052947
+    },
+    {
+      "system": "Dniester-Bug vs. Omo-Turkana Rift",
+      "basin_a": "HYBAS_2030007940",
+      "basin_b": "HYBAS_1030040260",
+      "name_a": "Dniester-Bug",
+      "name_b": "Omo-Turkana Rift",
+      "continent_a": "Europe",
+      "continent_b": "Africa",
+      "slope_a": -1.3816,
+      "slope_b": 1.2052,
+      "q_fdr_a": 1e-06,
+      "q_fdr_b": 5e-06,
+      "opposing_divergence": 2.587,
+      "detrended_r": -0.4441,
+      "inverse_correlation_r": -0.4441,
+      "p_hac": 0.0,
+      "hac_delta_beta": -2.6249,
+      "distance_km": 4856.5,
+      "anti_phase_driver": "IOD_DMI",
+      "anti_phase_r_a": -0.2175,
+      "anti_phase_r_b": 0.4069,
+      "dipole_strength": 52.7,
+      "pair_type": "confirmed_dipole",
+      "mechanism": "Opposing secular mass trends (-1.38 vs +1.21 cm/yr) with anti-phase IOD_DMI teleconnection (r=-0.22/+0.41; Bretherton N_eff = 32.4, p_eff = 0.0103, p_iaaft = 0.0450).",
+      "rho1_a": 0.8599,
+      "rho1_b": 0.904,
+      "n_eff_r": 32.4,
+      "p_eff_r": 0.010306,
+      "p_iaaft": 0.044955
+    }
+  ],
+  "featured_confirmed_dipole": {
+    "system": "Antarctic Cryosphere Redistribution",
+    "basin_a": "BASIN_WEST_ANTARCTICA",
+    "basin_b": "BASIN_EAST_ANTARCTICA",
+    "name_a": "West Antarctic Ice Sheet / Amundsen Sea",
+    "name_b": "East Antarctic Plateau / Dronning Maud Land",
+    "continent_a": "Antarctica",
+    "continent_b": "Antarctica",
+    "slope_a": -20.6713,
+    "slope_b": 1.4275,
+    "q_fdr_a": 0.0,
+    "q_fdr_b": 1e-06,
+    "opposing_divergence": 22.099,
+    "detrended_r": -0.4791,
+    "inverse_correlation_r": -0.4791,
+    "p_hac": 0.0,
+    "hac_delta_beta": -21.9659,
+    "distance_km": 3512.0,
+    "anti_phase_driver": null,
+    "anti_phase_r_a": null,
+    "anti_phase_r_b": null,
+    "dipole_strength": 73.0,
+    "pair_type": "statistical_anti_phase",
+    "mechanism": "Opposing secular trends (-20.67 vs +1.43 cm/yr); Bretherton N_eff = 17.9, p_eff = 0.0446, p_iaaft = 0.1738. No shared climate driver verified — treat as statistical coincidence / independent forcing.",
+    "rho1_a": 0.9509,
+    "rho1_b": 0.9153,
+    "n_eff_r": 17.9,
+    "p_eff_r": 0.044631,
+    "p_iaaft": 0.173826
+  },
+  "regime_shifts_detected": [
+    {
+      "basin_id": "BASIN_CALIFORNIA_CV",
+      "name": "California Central Valley Basin",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0006,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.2424
+    },
+    {
+      "basin_id": "BASIN_GREAT_BASIN_EAST",
+      "name": "Great Basin / Lahontan Basin",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0005,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.3231
+    },
+    {
+      "basin_id": "BASIN_SAO_FRANCISCO",
+      "name": "São Francisco River Basin",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0005,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.4104
+    },
+    {
+      "basin_id": "BASIN_YANGTZE",
+      "name": "Yangtze River Basin",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0008,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3057
+    },
+    {
+      "basin_id": "BASIN_YELLOW_RIVER",
+      "name": "Yellow River (Huang He) Basin",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.1988
+    },
+    {
+      "basin_id": "BASIN_INDUS",
+      "name": "Indus River Basin",
+      "breakpoint_year": 2015,
+      "pettitt_p": 0.0005,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2847
+    },
+    {
+      "basin_id": "BASIN_GANGES_BRAHMAPUTRA",
+      "name": "Ganges-Brahmaputra Basin",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.2169
+    },
+    {
+      "basin_id": "BASIN_CASPIAN",
+      "name": "Caspian Sea Basin",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.1609
+    },
+    {
+      "basin_id": "BASIN_TIBETAN_PLATEAU",
+      "name": "Qinghai-Tibetan Plateau Basin",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0316,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3057
+    },
+    {
+      "basin_id": "BASIN_CONGO",
+      "name": "Congo River Basin",
+      "breakpoint_year": 2017,
+      "pettitt_p": 0.0009,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.3167
+    },
+    {
+      "basin_id": "BASIN_SAHEL",
+      "name": "Sahel / Lake Chad Basin",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.1792
+    },
+    {
+      "basin_id": "BASIN_IOD_WEST",
+      "name": "Horn of Africa / Western IOD Basin",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0008,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.3982
+    },
+    {
+      "basin_id": "BASIN_IOD_EAST",
+      "name": "Sumatra-Java / Eastern IOD Basin",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.2256
+    },
+    {
+      "basin_id": "BASIN_WEST_ANTARCTICA",
+      "name": "West Antarctic Ice Sheet / Amundsen Sea",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.334
+    },
+    {
+      "basin_id": "BASIN_EAST_ANTARCTICA",
+      "name": "East Antarctic Plateau / Dronning Maud Land",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.1904
+    },
+    {
+      "basin_id": "BASIN_DANUBE",
+      "name": "Danube River Basin",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0006,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2022
+    },
+    {
+      "basin_id": "BASIN_MURRAY_DARLING",
+      "name": "Murray-Darling Basin",
+      "breakpoint_year": 2009,
+      "pettitt_p": 0.0165,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3125
+    },
+    {
+      "basin_id": "BASIN_RHINE",
+      "name": "Rhine River Basin",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0004,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.3233
+    },
+    {
+      "basin_id": "BASIN_COLORADO",
+      "name": "Colorado River Basin",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0004,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.3277
+    },
+    {
+      "basin_id": "BASIN_COLUMBIA",
+      "name": "Columbia River Basin",
+      "breakpoint_year": 2020,
+      "pettitt_p": 0.0165,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.2187
+    },
+    {
+      "basin_id": "BASIN_PARANA_LA_PLATA",
+      "name": "Paraná / La Plata Basin",
+      "breakpoint_year": 2019,
+      "pettitt_p": 0.0068,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3828
+    },
+    {
+      "basin_id": "BASIN_VOLGA",
+      "name": "Volga River Basin",
+      "breakpoint_year": 2009,
+      "pettitt_p": 0.0039,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.367
+    },
+    {
+      "basin_id": "BASIN_TIGRIS_EUPHRATES",
+      "name": "Tigris-Euphrates Basin",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0068,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3788
+    },
+    {
+      "basin_id": "BASIN_NILE",
+      "name": "Nile River Basin",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.2379
+    },
+    {
+      "basin_id": "BASIN_NIGER",
+      "name": "Niger River Basin",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0004,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.2221
+    },
+    {
+      "basin_id": "HYBAS_3030001840",
+      "name": "Ob-Irtysh River",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0429,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.488
+    },
+    {
+      "basin_id": "HYBAS_3030004740",
+      "name": "Yenisei-Angara",
+      "breakpoint_year": 2019,
+      "pettitt_p": 0.0117,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.1631
+    },
+    {
+      "basin_id": "HYBAS_3030009130",
+      "name": "Lena River",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0082,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.2029
+    },
+    {
+      "basin_id": "HYBAS_1030040310",
+      "name": "Ahaggar / Tanezrouft",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.1622
+    },
+    {
+      "basin_id": "HYBAS_4030000880",
+      "name": "Amur (Heilong)",
+      "breakpoint_year": 2018,
+      "pettitt_p": 0.0039,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.1634
+    },
+    {
+      "basin_id": "HYBAS_8030009560",
+      "name": "Mackenzie River",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0006,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.335
+    },
+    {
+      "basin_id": "HYBAS_3030009320",
+      "name": "Kolyma-Indigirka",
+      "breakpoint_year": 2018,
+      "pettitt_p": 0.0098,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3529
+    },
+    {
+      "basin_id": "HYBAS_5030087590",
+      "name": "Lake Eyre Basin",
+      "breakpoint_year": 2009,
+      "pettitt_p": 0.0195,
+      "optimal_driver": "NAO",
+      "driver_r": -0.1717
+    },
+    {
+      "basin_id": "HYBAS_2030085510",
+      "name": "Rub al-Khali Arabia",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.1727
+    },
+    {
+      "basin_id": "HYBAS_4030025460",
+      "name": "Godavari-Krishna",
+      "breakpoint_year": 2019,
+      "pettitt_p": 0.0057,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.5387
+    },
+    {
+      "basin_id": "HYBAS_3030005240",
+      "name": "Khatanga-Olenyok",
+      "breakpoint_year": 2011,
+      "pettitt_p": 0.0005,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.171
+    },
+    {
+      "basin_id": "HYBAS_1030040190",
+      "name": "Chari-Logone",
+      "breakpoint_year": 2018,
+      "pettitt_p": 0.0022,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.2631
+    },
+    {
+      "basin_id": "HYBAS_1030040220",
+      "name": "Murzuq / Fezzan",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.1543
+    },
+    {
+      "basin_id": "HYBAS_7030022240",
+      "name": "Saskatchewan-Nelson",
+      "breakpoint_year": 2017,
+      "pettitt_p": 0.027,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2214
+    },
+    {
+      "basin_id": "HYBAS_4030050210",
+      "name": "Tarim Basin",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.1942
+    },
+    {
+      "basin_id": "HYBAS_7030034520",
+      "name": "St. Lawrence-Lakes",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0012,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.1905
+    },
+    {
+      "basin_id": "HYBAS_1030008110",
+      "name": "Rufiji-Ruvuma",
+      "breakpoint_year": 2017,
+      "pettitt_p": 0.0068,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.344
+    },
+    {
+      "basin_id": "HYBAS_4030050240",
+      "name": "Syr Darya",
+      "breakpoint_year": 2018,
+      "pettitt_p": 0.0039,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.5101
+    },
+    {
+      "basin_id": "HYBAS_1030015850",
+      "name": "Orange-Vaal",
+      "breakpoint_year": 2020,
+      "pettitt_p": 0.0429,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.6376
+    },
+    {
+      "basin_id": "HYBAS_1030040250",
+      "name": "Libyan Desert",
+      "breakpoint_year": 2008,
+      "pettitt_p": 0.0117,
+      "optimal_driver": "NAO",
+      "driver_r": 0.1133
+    },
+    {
+      "basin_id": "HYBAS_7030049280",
+      "name": "Central America-Yuc.",
+      "breakpoint_year": 2015,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.4272
+    },
+    {
+      "basin_id": "HYBAS_7030000010",
+      "name": "Lerma-Santiago",
+      "breakpoint_year": 2015,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.2044
+    },
+    {
+      "basin_id": "HYBAS_7030049270",
+      "name": "Rio Grande",
+      "breakpoint_year": 2011,
+      "pettitt_p": 0.0006,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2226
+    },
+    {
+      "basin_id": "HYBAS_5030055960",
+      "name": "Murchison-Swan",
+      "breakpoint_year": 2017,
+      "pettitt_p": 0.0082,
+      "optimal_driver": "NAO",
+      "driver_r": 0.2393
+    },
+    {
+      "basin_id": "HYBAS_2030020320",
+      "name": "Seine-Loire-Elbe",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0006,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.3532
+    },
+    {
+      "basin_id": "HYBAS_8030005510",
+      "name": "Yukon River",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.2591
+    },
+    {
+      "basin_id": "HYBAS_1030023310",
+      "name": "Cavally-Sassandra",
+      "breakpoint_year": 2017,
+      "pettitt_p": 0.0014,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3078
+    },
+    {
+      "basin_id": "HYBAS_1030027430",
+      "name": "Mauritanian Adrar",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0018,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.1257
+    },
+    {
+      "basin_id": "HYBAS_2030085570",
+      "name": "Iranian Plateau",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.2725
+    },
+    {
+      "basin_id": "HYBAS_5030040360",
+      "name": "New Guinea",
+      "breakpoint_year": 2010,
+      "pettitt_p": 0.0047,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3546
+    },
+    {
+      "basin_id": "HYBAS_4030050220",
+      "name": "Amu Darya",
+      "breakpoint_year": 2017,
+      "pettitt_p": 0.0012,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.4202
+    },
+    {
+      "basin_id": "HYBAS_1030040300",
+      "name": "Atlas Endorheic",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.0673
+    },
+    {
+      "basin_id": "HYBAS_6030007950",
+      "name": "Tocantins-Araguaia",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0047,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.5021
+    },
+    {
+      "basin_id": "HYBAS_4030022790",
+      "name": "Irrawaddy River",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0165,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.1638
+    },
+    {
+      "basin_id": "HYBAS_5030015660",
+      "name": "Borneo (Kalimantan)",
+      "breakpoint_year": 2010,
+      "pettitt_p": 0.0014,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.546
+    },
+    {
+      "basin_id": "HYBAS_2030066850",
+      "name": "Ural-Emba Basin",
+      "breakpoint_year": 2011,
+      "pettitt_p": 0.0006,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3284
+    },
+    {
+      "basin_id": "HYBAS_6030018860",
+      "name": "Patagonia Atlantic",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3174
+    },
+    {
+      "basin_id": "HYBAS_9030000010",
+      "name": "NE Greenland Ice",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.1909
+    },
+    {
+      "basin_id": "HYBAS_7030022250",
+      "name": "Albany-Severn",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0032,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.2044
+    },
+    {
+      "basin_id": "HYBAS_2030026030",
+      "name": "Vistula-Oder-Neman",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.372
+    },
+    {
+      "basin_id": "HYBAS_2030065840",
+      "name": "Karakum Basin",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2321
+    },
+    {
+      "basin_id": "HYBAS_1030020050",
+      "name": "Ogooue-Sanaga",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0026,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.2836
+    },
+    {
+      "basin_id": "HYBAS_5030067860",
+      "name": "Fitzroy-Burdekin",
+      "breakpoint_year": 2009,
+      "pettitt_p": 0.0032,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3432
+    },
+    {
+      "basin_id": "HYBAS_7030014940",
+      "name": "Fraser-Skeena",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3395
+    },
+    {
+      "basin_id": "HYBAS_1030035180",
+      "name": "Betsiboka-Mangoky",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0039,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3131
+    },
+    {
+      "basin_id": "HYBAS_9030010370",
+      "name": "NW Greenland Ice",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.2246
+    },
+    {
+      "basin_id": "HYBAS_8030000010",
+      "name": "Kuskokwim-Susitna",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.1942
+    },
+    {
+      "basin_id": "HYBAS_1030040260",
+      "name": "Omo-Turkana Rift",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.4069
+    },
+    {
+      "basin_id": "HYBAS_6030011790",
+      "name": "Doce-Jequitinhonha",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0008,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.4012
+    },
+    {
+      "basin_id": "HYBAS_7030024600",
+      "name": "La Grande-James Bay",
+      "breakpoint_year": 2020,
+      "pettitt_p": 0.0498,
+      "optimal_driver": "NAO",
+      "driver_r": 0.1627
+    },
+    {
+      "basin_id": "HYBAS_2030085530",
+      "name": "Helmand-Sistan",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.271
+    },
+    {
+      "basin_id": "HYBAS_2030078740",
+      "name": "Hijaz-Asir",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.1742
+    },
+    {
+      "basin_id": "HYBAS_2030068690",
+      "name": "Kura-Aras Caucasus",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2996
+    },
+    {
+      "basin_id": "HYBAS_2030085580",
+      "name": "An-Nafud Arabia",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.1022
+    },
+    {
+      "basin_id": "HYBAS_8030010700",
+      "name": "Back-Coppermine",
+      "breakpoint_year": 2015,
+      "pettitt_p": 0.0057,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.2299
+    },
+    {
+      "basin_id": "HYBAS_4030031750",
+      "name": "Thar-Luni Basin",
+      "breakpoint_year": 2015,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "NAO",
+      "driver_r": -0.1716
+    },
+    {
+      "basin_id": "HYBAS_1030003990",
+      "name": "Jubba-Shebelle",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2786
+    },
+    {
+      "basin_id": "HYBAS_7030029460",
+      "name": "Churchill-Labrador",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0316,
+      "optimal_driver": "NAO",
+      "driver_r": 0.1799
+    },
+    {
+      "basin_id": "HYBAS_2030007930",
+      "name": "Dnieper River",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.2759
+    },
+    {
+      "basin_id": "HYBAS_8030016860",
+      "name": "Thelon-Kazan",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0039,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.3147
+    },
+    {
+      "basin_id": "HYBAS_5030073420",
+      "name": "Torrens-Nullarbor",
+      "breakpoint_year": 2010,
+      "pettitt_p": 0.0009,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.1693
+    },
+    {
+      "basin_id": "HYBAS_4030050230",
+      "name": "Lake Balkhash-Ili",
+      "breakpoint_year": 2018,
+      "pettitt_p": 0.0068,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.4581
+    },
+    {
+      "basin_id": "HYBAS_2030030090",
+      "name": "Baltic-Bothnia",
+      "breakpoint_year": 2017,
+      "pettitt_p": 0.0068,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.1998
+    },
+    {
+      "basin_id": "HYBAS_7030047840",
+      "name": "Brazos-Texas Gulf",
+      "breakpoint_year": 2010,
+      "pettitt_p": 0.0082,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3927
+    },
+    {
+      "basin_id": "HYBAS_1030027410",
+      "name": "Senegal-Gambia",
+      "breakpoint_year": 2009,
+      "pettitt_p": 0.0022,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3019
+    },
+    {
+      "basin_id": "HYBAS_2030006590",
+      "name": "Don River",
+      "breakpoint_year": 2008,
+      "pettitt_p": 0.0057,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.1811
+    },
+    {
+      "basin_id": "HYBAS_3030001850",
+      "name": "Taz-Pur Basin",
+      "breakpoint_year": 2015,
+      "pettitt_p": 0.0139,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.1742
+    },
+    {
+      "basin_id": "HYBAS_9030005280",
+      "name": "S. Greenland Ice",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.0809
+    },
+    {
+      "basin_id": "HYBAS_9030013780",
+      "name": "N. Greenland Ice",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.211
+    },
+    {
+      "basin_id": "HYBAS_1030023300",
+      "name": "Volta River",
+      "breakpoint_year": 2017,
+      "pettitt_p": 0.0032,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3877
+    },
+    {
+      "basin_id": "HYBAS_6030018850",
+      "name": "Desaguadero-Salado",
+      "breakpoint_year": 2009,
+      "pettitt_p": 0.0022,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2614
+    },
+    {
+      "basin_id": "HYBAS_7030038340",
+      "name": "Susquehanna-Hudson",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0008,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.2228
+    },
+    {
+      "basin_id": "HYBAS_7030021430",
+      "name": "Churchill (W. Hudson)",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0498,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.2704
+    },
+    {
+      "basin_id": "HYBAS_7030027430",
+      "name": "Koksoak-Ungava",
+      "breakpoint_year": 2010,
+      "pettitt_p": 0.0018,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2328
+    },
+    {
+      "basin_id": "HYBAS_8030005520",
+      "name": "Colville-N. Slope",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0139,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3386
+    },
+    {
+      "basin_id": "HYBAS_4030050450",
+      "name": "Inner Mongolia Gobi",
+      "breakpoint_year": 2010,
+      "pettitt_p": 0.0057,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.1518
+    },
+    {
+      "basin_id": "HYBAS_2030003440",
+      "name": "Anatolia-Kizilirmak",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0008,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3397
+    },
+    {
+      "basin_id": "HYBAS_4030050320",
+      "name": "Heihe-Hexi Basin",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.3845
+    },
+    {
+      "basin_id": "HYBAS_2030071190",
+      "name": "Makran-Hormuz",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.216
+    },
+    {
+      "basin_id": "HYBAS_4030006940",
+      "name": "Hai-Huai River",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0009,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.2884
+    },
+    {
+      "basin_id": "HYBAS_6030021870",
+      "name": "Patagonian Fjords",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2187
+    },
+    {
+      "basin_id": "HYBAS_4030050290",
+      "name": "Junggar Basin",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.5462
+    },
+    {
+      "basin_id": "HYBAS_2030037990",
+      "name": "Kola-Karelia",
+      "breakpoint_year": 2017,
+      "pettitt_p": 0.027,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.316
+    },
+    {
+      "basin_id": "HYBAS_2030073580",
+      "name": "Oman-Hadhramaut",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.288
+    },
+    {
+      "basin_id": "HYBAS_2030000010",
+      "name": "Levant-Taurus",
+      "breakpoint_year": 2015,
+      "pettitt_p": 0.0008,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3161
+    },
+    {
+      "basin_id": "HYBAS_4030050270",
+      "name": "Qaidam Basin",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0008,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.356
+    },
+    {
+      "basin_id": "HYBAS_4030029530",
+      "name": "Narmada-Tapi",
+      "breakpoint_year": 2019,
+      "pettitt_p": 0.0057,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3167
+    },
+    {
+      "basin_id": "HYBAS_8030038870",
+      "name": "S. Baffin Island",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.1532
+    },
+    {
+      "basin_id": "HYBAS_2030016230",
+      "name": "Rhone-Ebro",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0005,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.2925
+    },
+    {
+      "basin_id": "HYBAS_5030022500",
+      "name": "Philippines",
+      "breakpoint_year": 2011,
+      "pettitt_p": 0.0005,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.1832
+    },
+    {
+      "basin_id": "HYBAS_3030024310",
+      "name": "Uvs Nuur-Tuva",
+      "breakpoint_year": 2007,
+      "pettitt_p": 0.0498,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3944
+    },
+    {
+      "basin_id": "HYBAS_2030009230",
+      "name": "Balkans-Maritsa",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0006,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.257
+    },
+    {
+      "basin_id": "HYBAS_4030018350",
+      "name": "Malay Peninsula",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0014,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2414
+    },
+    {
+      "basin_id": "HYBAS_6030029280",
+      "name": "Peru Pacific Coast",
+      "breakpoint_year": 2011,
+      "pettitt_p": 0.0117,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2433
+    },
+    {
+      "basin_id": "HYBAS_6030009770",
+      "name": "Jaguaribe-NE Brazil",
+      "breakpoint_year": 2011,
+      "pettitt_p": 0.0195,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3921
+    },
+    {
+      "basin_id": "HYBAS_1030031860",
+      "name": "Sirte-Cyrenaica",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "NAO",
+      "driver_r": 0.1654
+    },
+    {
+      "basin_id": "HYBAS_1030029810",
+      "name": "Chelif-Medjerda",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "NAO",
+      "driver_r": -0.0823
+    },
+    {
+      "basin_id": "HYBAS_6030008320",
+      "name": "Mearim-Itapecuru",
+      "breakpoint_year": 2018,
+      "pettitt_p": 0.0082,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.5292
+    },
+    {
+      "basin_id": "HYBAS_1030015860",
+      "name": "Namib-Swakop",
+      "breakpoint_year": 2010,
+      "pettitt_p": 0.0039,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.4596
+    },
+    {
+      "basin_id": "HYBAS_1030040280",
+      "name": "Tibesti-Ennedi",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.224
+    },
+    {
+      "basin_id": "HYBAS_8030051550",
+      "name": "Ellesmere Island",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.126
+    },
+    {
+      "basin_id": "HYBAS_8030032840",
+      "name": "N. Baffin Island",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.0949
+    },
+    {
+      "basin_id": "HYBAS_1030000010",
+      "name": "Red Sea Hills",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0014,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3291
+    },
+    {
+      "basin_id": "HYBAS_4030017030",
+      "name": "Chao Phraya",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0165,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.4253
+    },
+    {
+      "basin_id": "HYBAS_7030033480",
+      "name": "Manicouagan-N. Shore",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "NAO",
+      "driver_r": 0.145
+    },
+    {
+      "basin_id": "HYBAS_2030048790",
+      "name": "Great Britain",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0005,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.3623
+    },
+    {
+      "basin_id": "HYBAS_2030085720",
+      "name": "Syrian Desert",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "NAO",
+      "driver_r": -0.0926
+    },
+    {
+      "basin_id": "HYBAS_7030034530",
+      "name": "St. John-Maritimes",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "NAO",
+      "driver_r": 0.1489
+    },
+    {
+      "basin_id": "HYBAS_1030022430",
+      "name": "Oueme-Ogun",
+      "breakpoint_year": 2017,
+      "pettitt_p": 0.0047,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3824
+    },
+    {
+      "basin_id": "HYBAS_5030031240",
+      "name": "Sulawesi",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0047,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.6708
+    },
+    {
+      "basin_id": "HYBAS_4030015090",
+      "name": "Annam-Dong Nai",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0369,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.3865
+    },
+    {
+      "basin_id": "HYBAS_4030050980",
+      "name": "Qiangtang Plateau",
+      "breakpoint_year": 2011,
+      "pettitt_p": 0.0005,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.3619
+    },
+    {
+      "basin_id": "HYBAS_5030081550",
+      "name": "Melanesia / Fiji",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.2132
+    },
+    {
+      "basin_id": "HYBAS_2030012730",
+      "name": "Po-Adige Basin",
+      "breakpoint_year": 2015,
+      "pettitt_p": 0.0005,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.2253
+    },
+    {
+      "basin_id": "HYBAS_2030007940",
+      "name": "Dniester-Bug",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.2175
+    },
+    {
+      "basin_id": "HYBAS_4030007860",
+      "name": "Huai-Shandong",
+      "breakpoint_year": 2010,
+      "pettitt_p": 0.0229,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.2606
+    },
+    {
+      "basin_id": "HYBAS_8030009570",
+      "name": "Anderson-Horton",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.2538
+    },
+    {
+      "basin_id": "HYBAS_5030082270",
+      "name": "NZ South Island",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0018,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.1958
+    },
+    {
+      "basin_id": "HYBAS_4030050410",
+      "name": "Turpan-Hami",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.2824
+    },
+    {
+      "basin_id": "HYBAS_5030007690",
+      "name": "Java Island",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.4126
+    },
+    {
+      "basin_id": "HYBAS_5030085040",
+      "name": "NZ North Island",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": 0.1654
+    },
+    {
+      "basin_id": "HYBAS_1030015030",
+      "name": "Olifants-Breede",
+      "breakpoint_year": 2010,
+      "pettitt_p": 0.0039,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.2923
+    },
+    {
+      "basin_id": "HYBAS_8030047650",
+      "name": "Devon-Somerset",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.1595
+    },
+    {
+      "basin_id": "HYBAS_2030005690",
+      "name": "Kuban-Azov",
+      "breakpoint_year": 2011,
+      "pettitt_p": 0.0008,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.2252
+    },
+    {
+      "basin_id": "HYBAS_4030000010",
+      "name": "Uda-Okhotsk",
+      "breakpoint_year": 2018,
+      "pettitt_p": 0.0082,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.2469
+    },
+    {
+      "basin_id": "HYBAS_2030057170",
+      "name": "Iceland",
+      "breakpoint_year": 2012,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "NAO",
+      "driver_r": 0.2078
+    },
+    {
+      "basin_id": "HYBAS_3030003790",
+      "name": "Gydan Peninsula",
+      "breakpoint_year": 2011,
+      "pettitt_p": 0.0165,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.1899
+    },
+    {
+      "basin_id": "HYBAS_2030014550",
+      "name": "Tiber-Apennines",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0498,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.1906
+    },
+    {
+      "basin_id": "HYBAS_2030054200",
+      "name": "Ireland",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0369,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.2775
+    },
+    {
+      "basin_id": "HYBAS_6030007960",
+      "name": "Guama-Turiacu",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0026,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.5796
+    },
+    {
+      "basin_id": "HYBAS_2030062920",
+      "name": "Novaya Zemlya",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.1275
+    },
+    {
+      "basin_id": "HYBAS_1030040370",
+      "name": "Lake Rukwa",
+      "breakpoint_year": 2019,
+      "pettitt_p": 0.0057,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.2656
+    },
+    {
+      "basin_id": "HYBAS_7030070790",
+      "name": "Hispaniola-PR",
+      "breakpoint_year": 2010,
+      "pettitt_p": 0.0026,
+      "optimal_driver": "ENSO_MEI",
+      "driver_r": -0.2032
+    },
+    {
+      "basin_id": "HYBAS_2030024230",
+      "name": "Jutland-Zealand",
+      "breakpoint_year": 2014,
+      "pettitt_p": 0.0009,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.2214
+    },
+    {
+      "basin_id": "HYBAS_2030006600",
+      "name": "Crimea-Azov",
+      "breakpoint_year": 2011,
+      "pettitt_p": 0.0009,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.2282
+    },
+    {
+      "basin_id": "HYBAS_4030034510",
+      "name": "Sakhalin Island",
+      "breakpoint_year": 2017,
+      "pettitt_p": 0.0012,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.2485
+    },
+    {
+      "basin_id": "HYBAS_8030022890",
+      "name": "Banks Island",
+      "breakpoint_year": 2016,
+      "pettitt_p": 0.0005,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.1542
+    },
+    {
+      "basin_id": "HYBAS_5030077640",
+      "name": "Tasmania",
+      "breakpoint_year": 2010,
+      "pettitt_p": 0.0009,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": -0.1214
+    },
+    {
+      "basin_id": "HYBAS_4030048900",
+      "name": "Sri Lanka",
+      "breakpoint_year": 2020,
+      "pettitt_p": 0.0498,
+      "optimal_driver": "NAO",
+      "driver_r": -0.1467
+    },
+    {
+      "basin_id": "HYBAS_2030059510",
+      "name": "Svalbard",
+      "breakpoint_year": 2013,
+      "pettitt_p": 0.0003,
+      "optimal_driver": "IOD_DMI",
+      "driver_r": 0.1236
+    }
+  ]
+}

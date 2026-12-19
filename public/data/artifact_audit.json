@@ -1,0 +1,263 @@
+{
+  "audit_version": "case-08-artifact-audit-v1",
+  "description": "Quantitative audit of 2017-2018 GRACE/GRACE-FO gap interpolation bias and degree-2/3 (C20/C30) SLR vs Mascon replacement.",
+  "gap_bias_audit": [
+    {
+      "basin_id": "BASIN_CALIFORNIA_CV",
+      "name": "California Central Valley Basin",
+      "missing_months_real": 35,
+      "gap_months_interpolated": 11,
+      "real_gaps": {
+        "n": 259,
+        "theil_sen_slope": -0.7132,
+        "ci_low": -0.8191,
+        "ci_high": -0.6174,
+        "p_orig": 0.0,
+        "p_hr": 0.000513,
+        "p_ols": 0.000544,
+        "n_star": 18.53,
+        "rho1": 0.9004
+      },
+      "interpolated_2017_2018": {
+        "n": 270,
+        "theil_sen_slope": -0.7073,
+        "ci_low": -0.8143,
+        "ci_high": -0.6119,
+        "p_orig": 0.0,
+        "p_hr": 0.000378,
+        "p_ols": 0.000866,
+        "n_star": 21.09,
+        "rho1": 0.9079
+      },
+      "slope_diff_cm_yr": 0.006,
+      "n_star_diff": 2.56,
+      "rho1_diff": 0.0075
+    },
+    {
+      "basin_id": "BASIN_INDUS",
+      "name": "Indus River Basin",
+      "missing_months_real": 35,
+      "gap_months_interpolated": 11,
+      "real_gaps": {
+        "n": 259,
+        "theil_sen_slope": -1.0971,
+        "ci_low": -1.1699,
+        "ci_high": -1.0271,
+        "p_orig": 0.0,
+        "p_hr": 4e-06,
+        "p_ols": 1e-06,
+        "n_star": 17.85,
+        "rho1": 0.8818
+      },
+      "interpolated_2017_2018": {
+        "n": 270,
+        "theil_sen_slope": -1.1042,
+        "ci_low": -1.1781,
+        "ci_high": -1.0344,
+        "p_orig": 0.0,
+        "p_hr": 2e-06,
+        "p_ols": 1e-06,
+        "n_star": 18.9,
+        "rho1": 0.8861
+      },
+      "slope_diff_cm_yr": -0.0071,
+      "n_star_diff": 1.05,
+      "rho1_diff": 0.0043
+    },
+    {
+      "basin_id": "BASIN_GANGES_BRAHMAPUTRA",
+      "name": "Ganges-Brahmaputra Basin",
+      "missing_months_real": 35,
+      "gap_months_interpolated": 11,
+      "real_gaps": {
+        "n": 259,
+        "theil_sen_slope": -1.3335,
+        "ci_low": -1.4025,
+        "ci_high": -1.2669,
+        "p_orig": 0.0,
+        "p_hr": 0.0,
+        "p_ols": 0.0,
+        "n_star": 26.58,
+        "rho1": 0.8411
+      },
+      "interpolated_2017_2018": {
+        "n": 270,
+        "theil_sen_slope": -1.3493,
+        "ci_low": -1.4242,
+        "ci_high": -1.2798,
+        "p_orig": 0.0,
+        "p_hr": 0.0,
+        "p_ols": 0.0,
+        "n_star": 23.98,
+        "rho1": 0.8564
+      },
+      "slope_diff_cm_yr": -0.0158,
+      "n_star_diff": -2.6,
+      "rho1_diff": 0.0153
+    },
+    {
+      "basin_id": "BASIN_AMAZON_LOWER",
+      "name": "Lower Amazon / Tapajós Basin",
+      "missing_months_real": 35,
+      "gap_months_interpolated": 11,
+      "real_gaps": {
+        "n": 259,
+        "theil_sen_slope": 0.092,
+        "ci_low": 0.0039,
+        "ci_high": 0.1719,
+        "p_orig": 0.040257,
+        "p_hr": 0.5195,
+        "p_ols": 0.967149,
+        "n_star": 25.54,
+        "rho1": 0.8909
+      },
+      "interpolated_2017_2018": {
+        "n": 270,
+        "theil_sen_slope": 0.102,
+        "ci_low": 0.0104,
+        "ci_high": 0.1833,
+        "p_orig": 0.027259,
+        "p_hr": 0.480496,
+        "p_ols": 0.848555,
+        "n_star": 27.57,
+        "rho1": 0.8881
+      },
+      "slope_diff_cm_yr": 0.0099,
+      "n_star_diff": 2.03,
+      "rho1_diff": -0.0029
+    },
+    {
+      "basin_id": "BASIN_WEST_ANTARCTICA",
+      "name": "West Antarctic Ice Sheet / Amundsen Sea",
+      "missing_months_real": 35,
+      "gap_months_interpolated": 11,
+      "real_gaps": {
+        "n": 259,
+        "theil_sen_slope": -20.6713,
+        "ci_low": -20.8493,
+        "ci_high": -20.455,
+        "p_orig": 0.0,
+        "p_hr": 0.0,
+        "p_ols": 0.0,
+        "n_star": 15.34,
+        "rho1": 0.9068
+      },
+      "interpolated_2017_2018": {
+        "n": 270,
+        "theil_sen_slope": -20.684,
+        "ci_low": -20.8533,
+        "ci_high": -20.4734,
+        "p_orig": 0.0,
+        "p_hr": 0.0,
+        "p_ols": 0.0,
+        "n_star": 15.9,
+        "rho1": 0.9074
+      },
+      "slope_diff_cm_yr": -0.0128,
+      "n_star_diff": 0.56,
+      "rho1_diff": 0.0006
+    }
+  ],
+  "slr_c20_c30_audit": [
+    {
+      "basin_id": "BASIN_WEST_ANTARCTICA",
+      "name": "West Antarctic Ice Sheet / Amundsen Sea",
+      "csr_all_corrections": {
+        "theil_sen_slope": -25.6038,
+        "ci_low": -25.8545,
+        "ci_high": -25.3829,
+        "p_hr": 0.0
+      },
+      "csr_mascon_c20_c30": {
+        "theil_sen_slope": -25.6447,
+        "ci_low": -25.8922,
+        "ci_high": -25.4263,
+        "p_hr": 0.0
+      },
+      "slope_diff_cm_yr": 0.041,
+      "paired_hac_delta_beta": 0.0374,
+      "paired_hac_p": 0.0,
+      "c20_c30_rms_cm": 0.562
+    },
+    {
+      "basin_id": "BASIN_EAST_ANTARCTICA",
+      "name": "East Antarctic Plateau / Dronning Maud Land",
+      "csr_all_corrections": {
+        "theil_sen_slope": 1.1838,
+        "ci_low": 1.1508,
+        "ci_high": 1.2139,
+        "p_hr": 0.0
+      },
+      "csr_mascon_c20_c30": {
+        "theil_sen_slope": 1.1467,
+        "ci_low": 1.1148,
+        "ci_high": 1.178,
+        "p_hr": 0.0
+      },
+      "slope_diff_cm_yr": 0.0371,
+      "paired_hac_delta_beta": 0.0351,
+      "paired_hac_p": 0.0,
+      "c20_c30_rms_cm": 0.546
+    },
+    {
+      "basin_id": "BASIN_CASPIAN",
+      "name": "Caspian Sea Basin",
+      "csr_all_corrections": {
+        "theil_sen_slope": -5.4985,
+        "ci_low": -5.7418,
+        "ci_high": -5.2566,
+        "p_hr": 1e-06
+      },
+      "csr_mascon_c20_c30": {
+        "theil_sen_slope": -5.5049,
+        "ci_low": -5.7484,
+        "ci_high": -5.2675,
+        "p_hr": 1e-06
+      },
+      "slope_diff_cm_yr": 0.0064,
+      "paired_hac_delta_beta": 0.01,
+      "paired_hac_p": 0.0,
+      "c20_c30_rms_cm": 0.152
+    },
+    {
+      "basin_id": "BASIN_CALIFORNIA_CV",
+      "name": "California Central Valley Basin",
+      "csr_all_corrections": {
+        "theil_sen_slope": -0.3054,
+        "ci_low": -0.3886,
+        "ci_high": -0.2269,
+        "p_hr": 0.025446
+      },
+      "csr_mascon_c20_c30": {
+        "theil_sen_slope": -0.3148,
+        "ci_low": -0.3987,
+        "ci_high": -0.2367,
+        "p_hr": 0.022923
+      },
+      "slope_diff_cm_yr": 0.0094,
+      "paired_hac_delta_beta": 0.0099,
+      "paired_hac_p": 0.0,
+      "c20_c30_rms_cm": 0.178
+    },
+    {
+      "basin_id": "BASIN_INDUS",
+      "name": "Indus River Basin",
+      "csr_all_corrections": {
+        "theil_sen_slope": -0.9005,
+        "ci_low": -0.9769,
+        "ci_high": -0.8191,
+        "p_hr": 4e-06
+      },
+      "csr_mascon_c20_c30": {
+        "theil_sen_slope": -0.9092,
+        "ci_low": -0.9879,
+        "ci_high": -0.8268,
+        "p_hr": 4e-06
+      },
+      "slope_diff_cm_yr": 0.0087,
+      "paired_hac_delta_beta": 0.0099,
+      "paired_hac_p": 3e-06,
+      "c20_c30_rms_cm": 0.195
+    }
+  ]
+}

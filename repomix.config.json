@@ -1,0 +1,20 @@
+{
+  "output": {
+    "filePath": "repomix-output.md",
+    "style": "markdown",
+    "splitOutput": 400000
+  },
+  "ignore": {
+    "useGitignore": true,
+    "customPatterns": [
+      "package-lock.json",
+      "repomix-output*.md",
+      "public/data/basins.geojson",
+      "public/data/basins_index.json",
+      "public/data/series/**",
+      "public/data/wind.json",
+      "public/textures/**",
+      "pipeline/.cache/**"
+    ]
+  }
+}

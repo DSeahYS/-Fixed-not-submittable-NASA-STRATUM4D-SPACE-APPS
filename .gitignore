@@ -1,0 +1,27 @@
+# Secrets (never commit local credentials; use .env.example as template)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Dependencies and build outputs
+node_modules/
+dist/
+.vite/
+
+# Python caches and local Earthdata NetCDF downloads (260+ MB)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pipeline/.cache/
+.ruff_cache/
+
+# Generated Repomix bundles
+repomix-output*.md
+
+# Logs and OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
