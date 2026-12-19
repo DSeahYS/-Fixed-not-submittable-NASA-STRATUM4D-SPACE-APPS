@@ -132,6 +132,11 @@ function fmtP(p: number): string {
   return p < 0.001 ? '< 0.001' : p.toFixed(3);
 }
 
+function fmtPLabel(label: string, p: number): string {
+  const s = fmtP(p);
+  return s.startsWith('<') ? `${label} ${s}` : `${label} = ${s}`;
+}
+
 function deriveSensitivityWindows(validYears: number[]): { startYears: number[]; endYears: number[] } {
   if (validYears.length < 4) {
     return { startYears: [2002, 2005, 2008], endYears: [2020, 2023, 2026] };
@@ -747,10 +752,10 @@ export default function CsvImporterModal({
                         {analysis.sen.slope.toFixed(4)}
                         {unitSuffix}
                       </strong>
-                      , adjusted p = {fmtP(analysis.consensus.mkHamedRao.p)} vs. raw:{' '}
+                      , {fmtPLabel('adjusted p', analysis.consensus.mkHamedRao.p)} vs. raw:{' '}
                       {analysis.comparisonSen.slope >= 0 ? '+' : ''}
                       {analysis.comparisonSen.slope.toFixed(4)}
-                      {unitSuffix}, p = {fmtP(analysis.comparisonConsensus.mkHamedRao.p)}).
+                      {unitSuffix}, {fmtPLabel('p', analysis.comparisonConsensus.mkHamedRao.p)}).
                     </>
                   ) : (
                     <>
@@ -760,10 +765,10 @@ export default function CsvImporterModal({
                         {analysis.sen.slope.toFixed(4)}
                         {unitSuffix}
                       </strong>
-                      , p* = {fmtP(analysis.consensus.mkHamedRao.p)} vs. raw seasonal:{' '}
+                      , {fmtPLabel('p*', analysis.consensus.mkHamedRao.p)} vs. raw seasonal:{' '}
                       {analysis.comparisonSen.slope >= 0 ? '+' : ''}
                       {analysis.comparisonSen.slope.toFixed(4)}
-                      {unitSuffix}, p* = {fmtP(analysis.comparisonConsensus.mkHamedRao.p)}).
+                      {unitSuffix}, {fmtPLabel('p*', analysis.comparisonConsensus.mkHamedRao.p)}).
                     </>
                   )}
                 </span>
@@ -850,7 +855,7 @@ export default function CsvImporterModal({
                     {Math.round(analysis.pettitt.breakpointYear)}
                   </div>
                   <div className="text-caption text-ink-3 tnum mt-0.5">
-                    p = {fmtP(analysis.pettitt.pValue)} ({analysis.pettitt.isSignificantShift
+                    {fmtPLabel('p', analysis.pettitt.pValue)} ({analysis.pettitt.isSignificantShift
                       ? isStudentMode ? 'clear jump' : 'significant shift'
                       : isStudentMode ? 'gradual change' : 'gradual / non-significant'})
                   </div>
@@ -953,7 +958,7 @@ export default function CsvImporterModal({
                         {isStudentMode ? 'Memory-adjusted check (Hamed-Rao)' : 'Hamed-Rao MK (AR corrected)'}
                       </dt>
                       <dd className="m-0 tnum text-ink-1">
-                        Z = {analysis.consensus.mkHamedRao.z.toFixed(2)}, {isStudentMode ? 'adj. p' : 'p*'} = {fmtP(analysis.consensus.mkHamedRao.p)} (n*={analysis.consensus.mkHamedRao.nStar})
+                        Z = {analysis.consensus.mkHamedRao.z.toFixed(2)}, {fmtP(analysis.consensus.mkHamedRao.p).startsWith('<') ? `${isStudentMode ? 'adj. p' : 'p*'} ${fmtP(analysis.consensus.mkHamedRao.p)}` : `${isStudentMode ? 'adj. p' : 'p*'} = ${fmtP(analysis.consensus.mkHamedRao.p)}`} (n*={analysis.consensus.mkHamedRao.nStar})
                       </dd>
                     </div>
                     <div className="flex items-center justify-between py-1.5">
@@ -1158,7 +1163,7 @@ export default function CsvImporterModal({
                                 {basinComparison.hac.deltaBeta.toFixed(3)} /yr
                               </div>
                               <div className="text-caption text-ink-3 tnum mt-0.5">
-                                p = {fmtP(basinComparison.hac.pValue)} ({basinComparison.hac.significant ? 'significantly different' : 'no significant gap'})
+                                {fmtPLabel('p', basinComparison.hac.pValue)} ({basinComparison.hac.significant ? 'significantly different' : 'no significant gap'})
                               </div>
                             </>
                           ) : (
@@ -1190,7 +1195,7 @@ export default function CsvImporterModal({
                                     <strong className={hac.significant ? 'text-warn' : 'text-ok'}>
                                       {hac.significant ? 'differ noticeably' : 'are not statistically distinguishable'}
                                     </strong>{' '}
-                                    (p = {fmtP(hac.pValue)}).
+                                    ({fmtPLabel('p', hac.pValue)}).
                                   </>
                                 )}
                                 {' '}Reminder: moving together does not prove one causes the other; compare slopes directly only when both series share the same unit.
@@ -1209,7 +1214,7 @@ export default function CsvImporterModal({
                                     {hac.deltaBeta >= 0 ? '+' : ''}
                                     {hac.deltaBeta.toFixed(4)}
                                   </span>{' '}
-                                  /yr (95% CI [{hac.ciLow.toFixed(4)}, {hac.ciHigh.toFixed(4)}], p = {fmtP(hac.pValue)},{' '}
+                                  /yr (95% CI [{hac.ciLow.toFixed(4)}, {hac.ciHigh.toFixed(4)}], {fmtPLabel('p', hac.pValue)},{' '}
                                   {hac.significant ? 'reject H₀: β_csv = β_basin' : 'fail to reject H₀: β_csv = β_basin'}).
                                 </>
                               )}{' '}
