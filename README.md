@@ -131,6 +131,17 @@ Every screenshot below was captured directly from the verified `v3.1 + Wave C` b
 
 ---
 
+### 8. NASA GIBS Imagery Overlays on the 3D Globe
+
+| Rainfall (GPM IMERG) | Land Temperature (VIIRS) | Water Storage Map (GRACE / GRACE-FO) |
+| :---: | :---: | :---: |
+| ![GPM IMERG rainfall overlay on 3D globe](screenshots/layer_rainfall.png) | ![VIIRS daytime land surface temperature overlay on 3D globe](screenshots/layer_land_temperature.png) | ![GRACE/GRACE-FO equivalent water thickness overlay on 3D globe](screenshots/layer_grace_water_storage.png) |
+| *GPM IMERG precipitation rate (`15 Feb 2026`, `0.1 mm/h` to `>25 mm/h`).* | *NOAA-20 VIIRS daytime land surface temperature (`15 Feb 2026`, `-20°C` to `+50°C`).* | *GRACE / GRACE-FO equivalent water thickness anomaly (`1 Feb 2026`, `-20 cm` to `+20 cm`).* |
+
+*The **Satellite imagery overlay** switch in the left panel is decoupled from the **Variable** trend selector, so passive GIBS WMS imagery is never mistaken for computed trend statistics.*
+
+---
+
 ## Key Upgrades Implemented Over the Original Submission
 
 1. **Coherence and bug fixes.** Unified 3D Globe, 2D Map, and sidebar on all 215 basins; fixed monthly cadence defaults (`monthsPerStep = 1`); synced Case 07 AIRS CO date (`2015-10-14`); preserved `null` slots in `nasaPower.ts` instead of phase-shifting missing months; bumped 2024 caps to 2026; fixed `NO₂` `1e15` scaling across 28 series files and `multi_var_stats.json`; separated `EVPTRNS` (`MJ/m²/day`) and `evap_lis` (`mm/month`) onto dual Y-axes; fixed `AGREE_SIGNIFICANT` / `AGREE_NOT_SIGNIFICANT` hover tooltips and the West vs. East Antarctica featured-pair hint; fixed light-theme Recharts tooltips, strokes, and Tab 5 `ciLow` mask; fixed `p = <` formatting typos across all panels and exports.
@@ -148,7 +159,7 @@ Documented honestly from direct local measurements during this build:
 - **Sparse VEDA coverage (`4/215`).** Full monthly VEDA extraction across all 215 basins requires ~120,000 API calls (~1.3 s/call). `pipeline/fetch_veda.py --all-basins` supports batch backfill.
 - **NISAR catalog-only & MODIS single-centroid pixel.** Full InSAR displacement stacking requires downloading large `.h5` granules via Earthdata; MOD13C2 polygon-weighted NDVI extraction is not yet executed. Both caveats are displayed directly in the UI.
 - **Toolchains not installed locally.** `cargo`, `wasm-pack`, `duckdb`, `ruff`, and `pyright` are absent in this environment, so Rust-WASM, DuckDB-WASM, and WebGPU streaming were not built. (`ruff` and `pyright` run as advisory steps in CI.)
-- **External GIBS tile rendering in headless tests.** Online NASA GIBS raster layers (`precipitation`, `surface-temp`, `AIRS_CO_500HPA`, etc.) require live external tile reachability from the viewer's browser.
+- **External GIBS overlays.** Live NASA GIBS WMS layers (`precipitation`, `surface-temp`, `grace-ewt`, `ndvi`, `AIRS_CO_500HPA`, `OMI_NO2`) fetch directly from `gibs.earthdata.nasa.gov` and take a few seconds to render over the globe depending on network latency.
 
 ---
 
